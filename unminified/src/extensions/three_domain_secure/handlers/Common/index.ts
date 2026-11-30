@@ -112,7 +112,23 @@ export default abstract class Base3DSHandler extends AbstractThreeDSecureHandler
     if (this.callbacks.challenge) {
       payload['paymentFlow'] = PaymentFlow.REDIRECT;
     }
+    const lineItems = this.getConfirmLineItems();
+    if (lineItems) {
+      payload['lineItems'] = lineItems;
+    }
     return payload;
+  }
+
+  // dLocal only: paymentInfo.lineItems goes on the confirm as the top-level lineItems. chargebee-app reads the plan
+  // line's name for the statement descriptor's {{plan.name}}, which dLocal sends as card.descriptor.
+  private getConfirmLineItems(): Record<string, unknown>[] | undefined {
+    if (this.config.gateway !== Gateway.DLOCAL) {
+      return undefined;
+    }
+    const lineItems = (this.paymentInfo as {lineItems?: unknown}).lineItems;
+    return Array.isArray(lineItems) && lineItems.length
+      ? lineItems.map((lineItem) => ({...(lineItem as Record<string, unknown>)}))
+      : undefined;
   }
 
   protected closeWindowIfOpen() {

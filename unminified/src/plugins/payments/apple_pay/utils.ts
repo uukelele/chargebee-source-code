@@ -23,6 +23,7 @@ export function transformAddress(address: AddressContact): any {
       countryCode: address.countryCode,
       country: address.country,
       email: address.emailAddress,
+      ...(address.phoneNumber ? {phone: address.phoneNumber} : {}),
     };
   }
   return _address;

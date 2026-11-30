@@ -66,6 +66,7 @@ export default class GooglePayHandler implements GooglePayment {
       case Gateway.VANTIV:
       case Gateway.CHARGEBEE_PAYMENTS:
       case Gateway.WORLDPAY:
+      case Gateway.Nuvei:
         return new DirectGooglePayHandler(this);
       case Gateway.DEUTSCHE_BANK:
         return new DeutscheBankGooglePayHandler(this);

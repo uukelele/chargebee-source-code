@@ -15,6 +15,7 @@ import Ids from '@/constants/ids';
 import {ButtonOption, PaymentData, PaymentRequestOptions} from '@/plugins/payments/google_pay/types';
 import {constructPaymentIntentApiPayload} from '@/internal/common/utils';
 import LightBox from '@/extensions/three_domain_secure/common/lightbox';
+import {splitFullName} from '@/utils/name';
 
 export default abstract class AbstractGooglePayHandler {
   protected parent: GooglePayHandler;
@@ -207,18 +208,19 @@ export default abstract class AbstractGooglePayHandler {
       out.billing_address = {
         firstName: pp.firstName,
         lastName: pp.lastName,
-        phone: pp.phone,
-        addressLine1: pp.billingAddress.line1,
-        addressLine2: pp.billingAddress.line2,
+        phone: pp.billingAddress.phoneNumber || pp.phone,
+        addressLine1: pp.billingAddress.address1 || pp.billingAddress.line1,
+        addressLine2: pp.billingAddress.address2 || pp.billingAddress.line2,
+        ...(pp.billingAddress.address3 ? {addressLine3: pp.billingAddress.address3} : {}),
         zip: pp.billingAddress.postalCode,
-        state: pp.billingAddress.state,
-        city: pp.billingAddress.city,
+        state: pp.billingAddress.administrativeArea || pp.billingAddress.state,
+        city: pp.billingAddress.locality || pp.billingAddress.city,
         countryCode: pp.billingAddress.countryCode,
       };
-      let names = pp.billingAddress.name && pp.billingAddress.name.split(' ');
-      if (names && names.length > 1) {
+      const names = splitFullName(pp.billingAddress.name);
+      if (names.length) {
         out.billing_address.firstName = names[0];
-        out.billing_address.lastName = names[1];
+        if (names[1]) out.billing_address.lastName = names[1];
       }
     }
 
@@ -227,14 +229,15 @@ export default abstract class AbstractGooglePayHandler {
         firstName: pp.shippingAddress.name,
         addressLine1: pp.shippingAddress.address1,
         addressLine2: pp.shippingAddress.address2,
+        ...(pp.shippingAddress.address3 ? {addressLine3: pp.shippingAddress.address3} : {}),
         zip: pp.shippingAddress.postalCode,
         state: pp.shippingAddress.administrativeArea,
         city: pp.shippingAddress.locality,
         countryCode: pp.shippingAddress.countryCode,
-        phone: pp.shippingAddress.phone,
+        phone: pp.shippingAddress.phoneNumber || pp.shippingAddress.phone,
       };
-      let names = pp.shippingAddress.name && pp.shippingAddress.name.split(' ');
-      if (names && names.length > 1) {
+      const names = splitFullName(pp.shippingAddress.name);
+      if (names.length) {
         out.shipping_address.firstName = names[0];
         out.shipping_address.lastName = names[1];
       }

@@ -47,6 +47,7 @@ import HandlerFactory from '@/extensions/three_domain_secure/handlers/Common/Fac
 import DeutscheBank3DSHandler from './handlers/deutsche_bank';
 import Ecentric3DSHandler from './handlers/ecentric';
 import Nmi3DSHandler from './handlers/nmi';
+import Nuvei3DSHandler from '@/extensions/three_domain_secure/handlers/nuvei';
 
 export default class ThreeDSecureHandler implements ThreeDSHandler {
   public site: string;
@@ -181,8 +182,9 @@ export default class ThreeDSecureHandler implements ThreeDSHandler {
           return this.getEcentric3DSHandler();
         case Gateway.METRICS_GLOBAL:
         case Gateway.WINDCAVE:
-        case Gateway.Nuvei:
           return new PAYFURL3DSHandler(this);
+        case Gateway.Nuvei:
+          return this.getNuvei3DSHandler();
         case Gateway.EBANX:
           return new Ebanx3DSHandler(this);
         case Gateway.GLOBAL_PAYMENTS:
@@ -278,6 +280,18 @@ export default class ThreeDSecureHandler implements ThreeDSHandler {
         return this.getOrchestrator3DSHandler(integrationName);
       }
       return new Ecentric3DSHandler(this);
+    });
+  }
+
+  /** Nuvei via PayFurl (integration_name = "payfurl") uses PAYFURL3DSHandler.
+   *  Any other credential, including a non-PayFurl integration_name, uses Nuvei3DSHandler. */
+  private getNuvei3DSHandler(): Promise<AbstractThreeDSecureHandler> {
+    return this.fetchGatewayCredential().then((resp) => {
+      const integrationName = resp && resp.integration_name;
+      if (typeof integrationName === 'string' && integrationName.trim().toLowerCase() === Orchestrator.PAYFURL) {
+        return new PAYFURL3DSHandler(this);
+      }
+      return new Nuvei3DSHandler(this);
     });
   }
 

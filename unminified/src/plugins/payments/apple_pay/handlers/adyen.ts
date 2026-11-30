@@ -44,6 +44,7 @@ export default class AdyenApplepayHandler extends ApplepayHandler {
         firstName: paymentEvent.shippingContact.givenName,
         lastName: paymentEvent.shippingContact.familyName,
         email: paymentEvent.shippingContact.emailAddress,
+        ...(paymentEvent.shippingContact.phoneNumber ? {phone: paymentEvent.shippingContact.phoneNumber} : {}),
       };
     }
     if (
@@ -130,16 +131,21 @@ export default class AdyenApplepayHandler extends ApplepayHandler {
         try {
           this.applePayToken = state.data.paymentMethod.applePayToken;
           let _email = null;
+          let phone: string;
 
           // Only extract email if shippingContact exists
           if (this.paymentEvent && this.paymentEvent.payment && this.paymentEvent.payment.shippingContact) {
             _email = this.paymentEvent.payment.shippingContact.emailAddress || null;
+            phone = this.paymentEvent.payment.shippingContact.phoneNumber;
           }
 
           const intent = await this.confirmPayment({
             tmpToken: this.applePayToken,
             paymentMethodType: PaymentMethodType.APPLEPAY,
-            customer: {email: _email},
+            customer: {
+              email: _email,
+              ...(phone ? {phone} : {}),
+            },
           });
           if (intent.status === PaymentIntentStatus.AUTHORIZED) {
             actions.resolve({});

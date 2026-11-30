@@ -16,6 +16,7 @@ import {worldpayGPayDDC, worldpayHandleRequiresChallenge} from '@/utils/payments
 import IframeClientLoader from '@/hosted_fields/host/iframe-client-loader';
 import {Master as M} from '@/hosted_fields/common/enums';
 import Ids from '@/constants/ids';
+import {splitFullName} from '@/utils/name';
 
 const BASE_REQUEST = {
   apiVersion: 2,
@@ -51,10 +52,11 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
       allowedCardNetworks: ALLOWED_CARD_NETWORKS,
     };
 
-    if (paymentRequestOptions.requestBillingAddress) {
+    if (paymentRequestOptions.requestBillingAddress || paymentRequestOptions.requestPayerPhone) {
       cardParameters.billingAddressRequired = true;
       cardParameters.billingAddressParameters = {
-        format: 'FULL',
+        format: paymentRequestOptions.requestBillingAddress ? 'FULL' : 'MIN',
+        ...(paymentRequestOptions.requestPayerPhone ? {phoneNumberRequired: true} : {}),
       };
     }
 
@@ -145,6 +147,11 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
           gateway: 'worldpay',
           gatewayMerchantId: this.gatewayCredential.google_pay && this.gatewayCredential.google_pay.gateway_merchant_id,
         };
+      case Gateway.Nuvei:
+        return {
+          gateway: 'nuveidigital',
+          gatewayMerchantId: this.getEnvironment() === 'PRODUCTION' ? 'nuveidigital' : 'googletest',
+        };
     }
   }
 
@@ -165,6 +172,9 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
     paymentDataRequest.transactionInfo = this.getGoogleTransactionInfo();
     paymentDataRequest.shippingAddressRequired = paymentRequestOptions.requestShippingAddress || false;
     paymentDataRequest.emailRequired = paymentRequestOptions.requestPayerEmail || false;
+    if (paymentRequestOptions.requestShippingAddress && paymentRequestOptions.requestPayerPhone) {
+      paymentDataRequest.shippingAddressParameters = {phoneNumberRequired: true};
+    }
 
     if (this.getGoogleMerchantId() != null) {
       paymentDataRequest.merchantInfo = {
@@ -383,6 +393,8 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
         return this.checkoutComHandlePaymentAttempt(paymentAttempt);
       case Gateway.VANTIV:
         return this.vantivHandlePaymentAttempt(paymentAttempt);
+      case Gateway.Nuvei:
+        return this.nuveiHandlePaymentAttempt(paymentAttempt);
       case Gateway.WORLDPAY:
         return this.worldpayGPayHandlePaymentAttempt(paymentAttempt);
       default:
@@ -393,6 +405,23 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
   protected vantivHandlePaymentAttempt(paymentAttempt: PaymentAttempt): Promise<any> {
     // Vantiv Google Pay goes straight through: backend decrypts the token and
     // authorizes with Vantiv. No client-side 3DS/challenge is expected.
+    return Promise.resolve(true).then(() => {
+      switch (paymentAttempt.status) {
+        case PaymentAttemptStatus.AUTHORIZED: {
+          this.callSuccess();
+          return true;
+        }
+        case PaymentAttemptStatus.REFUSED:
+        default: {
+          throw this.intentError();
+        }
+      }
+    });
+  }
+
+  protected nuveiHandlePaymentAttempt(paymentAttempt: PaymentAttempt): Promise<any> {
+    // Nuvei Google Pay is non-3DS for now: backend sends the token to Nuvei /payment
+    // as externalToken.mobileToken. No client-side challenge is expected.
     return Promise.resolve(true).then(() => {
       switch (paymentAttempt.status) {
         case PaymentAttemptStatus.AUTHORIZED: {
@@ -558,6 +587,11 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
         return {
           token: paymentData.paymentMethodData.tokenizationData.token,
         };
+      case Gateway.Nuvei:
+        // Nuvei's externalToken.mobileToken is the entire paymentMethodData object as a string.
+        return {
+          token: JSON.stringify(paymentData.paymentMethodData),
+        };
     }
   }
 
@@ -580,12 +614,15 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
 
     if (this.approvedPayload.shippingAddress) {
       shippingAddressObj = this.formatAddress(this.approvedPayload.shippingAddress);
+      if (this.approvedPayload.shippingAddress.phoneNumber) {
+        shippingAddressObj.phone = this.approvedPayload.shippingAddress.phoneNumber;
+      }
     }
 
     if (!isObjectEmpty(this.approvedPayload.billingAddress)) {
       const _billingAddress = this.approvedPayload.billingAddress;
-      let names = _billingAddress.name && _billingAddress.name.split(' ');
-      if (names && names.length > 1) {
+      const names = splitFullName(_billingAddress.name);
+      if (names.length > 1) {
         otherDetails.firstName = names[0];
         otherDetails.lastName = names[1];
       } else {
@@ -595,6 +632,7 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
       otherDetails = {
         ...otherDetails,
         billingAddress: this.formatAddress(_billingAddress),
+        ...(_billingAddress.phoneNumber ? {phone: _billingAddress.phoneNumber} : {}),
       };
     }
     if (
@@ -604,7 +642,8 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
       this.getPaymentIntent().gateway === Gateway.VANTIV ||
       this.getPaymentIntent().gateway === Gateway.NMI ||
       this.getPaymentIntent().gateway === Gateway.CHARGEBEE_PAYMENTS ||
-      this.getPaymentIntent().gateway === Gateway.WORLDPAY
+      this.getPaymentIntent().gateway === Gateway.WORLDPAY ||
+      this.getPaymentIntent().gateway === Gateway.Nuvei
     ) {
       const tokenKey = this.getPaymentIntent().gateway === Gateway.CHECKOUT_COM ? 'googlePay' : 'tempToken';
       const returnObj: {paymentMethodType: string; paymentMethodDetails: any; shippingAddress?: any} = {

@@ -1,483 +1,507 @@
 var map = {
 	"./Common": [
-		370,
+		372,
 		9,
-		105
+		106
 	],
 	"./Common/": [
-		370,
+		372,
 		9,
-		105
+		106
 	],
 	"./Common/Factory/HandlerFactory": [
-		563,
+		567,
 		9,
-		357
+		358
 	],
 	"./Common/Factory/HandlerFactory.ts": [
-		563,
+		567,
 		9,
-		357
+		358
 	],
 	"./Common/RawCard3DSHandler": [
-		443,
+		445,
 		9,
-		406
+		408
 	],
 	"./Common/RawCard3DSHandler.ts": [
-		443,
+		445,
 		9,
-		406
+		408
 	],
 	"./Common/UnifiedGatewaySDKHandler": [
-		444,
+		446,
 		9,
-		407
+		409
 	],
 	"./Common/UnifiedGatewaySDKHandler.ts": [
-		444,
+		446,
 		9,
-		407
+		409
 	],
 	"./Common/index": [
-		370,
+		372,
 		9,
-		105
+		106
 	],
 	"./Common/index.ts": [
-		370,
+		372,
 		9,
-		105
+		106
 	],
 	"./Common/types": [
-		420,
-		489
+		423,
+		491
 	],
 	"./Common/types.ts": [
-		420,
-		489
+		423,
+		491
 	],
 	"./abstract": [
-		317,
-		405
+		318,
+		407
 	],
 	"./abstract.ts": [
-		317,
-		405
+		318,
+		407
 	],
 	"./adyen": [
-		426,
+		428,
 		1,
 		2,
-		63
+		64
 	],
 	"./adyen/": [
-		426,
+		428,
 		1,
 		2,
-		63
+		64
 	],
 	"./adyen/index": [
-		426,
+		428,
 		1,
 		2,
-		63
+		64
 	],
 	"./adyen/index.ts": [
-		426,
+		428,
 		1,
 		2,
-		63
+		64
 	],
 	"./adyen/types": [
-		740,
-		490
+		744,
+		492
 	],
 	"./adyen/types.ts": [
-		740,
-		490
+		744,
+		492
 	],
 	"./bank_of_america": [
-		434,
-		76
+		436,
+		77
 	],
 	"./bank_of_america/": [
-		434,
-		76
+		436,
+		77
 	],
 	"./bank_of_america/index": [
-		434,
-		76
+		436,
+		77
 	],
 	"./bank_of_america/index.ts": [
-		434,
-		76
+		436,
+		77
 	],
 	"./bluesnap": [
-		430,
-		58
+		432,
+		59
 	],
 	"./bluesnap/": [
-		430,
-		58
+		432,
+		59
 	],
 	"./bluesnap/BluesnapGatewayConfig": [
-		501,
-		416
+		505,
+		419
 	],
 	"./bluesnap/BluesnapGatewayConfig.ts": [
-		501,
-		416
+		505,
+		419
 	],
 	"./bluesnap/index": [
-		430,
-		58
+		432,
+		59
 	],
 	"./bluesnap/index.ts": [
-		430,
-		58
+		432,
+		59
 	],
 	"./bluesnap/types": [
-		741,
-		491
+		745,
+		493
 	],
 	"./bluesnap/types.ts": [
-		741,
-		491
+		745,
+		493
 	],
 	"./braintree": [
-		427,
+		429,
 		7,
-		49
+		50
 	],
 	"./braintree/": [
-		427,
+		429,
 		7,
-		49
+		50
 	],
 	"./braintree/index": [
-		427,
+		429,
 		7,
-		49
+		50
 	],
 	"./braintree/index.ts": [
-		427,
+		429,
 		7,
-		49
+		50
 	],
 	"./braintree/redirect": [
-		257,
+		259,
 		7,
-		417
+		420
 	],
 	"./braintree/redirect.ts": [
-		257,
+		259,
 		7,
-		417
+		420
 	],
 	"./braintree/types": [
-		356,
-		492
+		358,
+		494
 	],
 	"./braintree/types.ts": [
-		356,
-		492
+		358,
+		494
 	],
 	"./chargebee_payments": [
-		440,
+		442,
 		1,
 		2,
-		64
+		65
 	],
 	"./chargebee_payments/": [
-		440,
+		442,
 		1,
 		2,
-		64
+		65
 	],
 	"./chargebee_payments/index": [
-		440,
+		442,
 		1,
 		2,
-		64
+		65
 	],
 	"./chargebee_payments/index.ts": [
-		440,
+		442,
 		1,
 		2,
-		64
+		65
 	],
 	"./checkout": [
-		428,
-		70
+		430,
+		71
 	],
 	"./checkout/": [
-		428,
-		70
+		430,
+		71
 	],
 	"./checkout/index": [
-		428,
-		70
+		430,
+		71
 	],
 	"./checkout/index.ts": [
-		428,
-		70
+		430,
+		71
 	],
 	"./cybersource": [
-		429,
-		60
+		431,
+		61
 	],
 	"./cybersource/": [
-		429,
-		60
+		431,
+		61
 	],
 	"./cybersource/index": [
-		429,
-		60
+		431,
+		61
 	],
 	"./cybersource/index.ts": [
-		429,
-		60
+		431,
+		61
 	],
 	"./deutsche_bank": [
-		445,
+		447,
 		44
 	],
 	"./deutsche_bank/": [
-		445,
+		447,
 		44
 	],
 	"./deutsche_bank/index": [
-		445,
+		447,
 		44
 	],
 	"./deutsche_bank/index.ts": [
-		445,
+		447,
 		44
 	],
 	"./ebanx": [
-		436,
-		71
+		438,
+		72
 	],
 	"./ebanx/": [
-		436,
-		71
+		438,
+		72
 	],
 	"./ebanx/index": [
-		436,
-		71
+		438,
+		72
 	],
 	"./ebanx/index.ts": [
-		436,
-		71
+		438,
+		72
 	],
 	"./ecentric": [
-		446,
+		448,
 		45
 	],
 	"./ecentric/": [
-		446,
+		448,
 		45
 	],
 	"./ecentric/index": [
-		446,
+		448,
 		45
 	],
 	"./ecentric/index.ts": [
-		446,
+		448,
 		45
 	],
 	"./global_payments": [
-		441,
-		72
+		443,
+		73
 	],
 	"./global_payments/": [
-		441,
-		72
+		443,
+		73
 	],
 	"./global_payments/index": [
-		441,
-		72
+		443,
+		73
 	],
 	"./global_payments/index.ts": [
-		441,
-		72
+		443,
+		73
 	],
 	"./ingenico_direct": [
-		431,
-		77
+		433,
+		78
 	],
 	"./ingenico_direct/": [
-		431,
-		77
+		433,
+		78
 	],
 	"./ingenico_direct/index": [
-		431,
-		77
+		433,
+		78
 	],
 	"./ingenico_direct/index.ts": [
-		431,
-		77
+		433,
+		78
 	],
 	"./mollie": [
-		433,
-		78
+		435,
+		79
 	],
 	"./mollie/": [
-		433,
-		78
+		435,
+		79
 	],
 	"./mollie/index": [
-		433,
-		78
+		435,
+		79
 	],
 	"./mollie/index.ts": [
-		433,
-		78
+		435,
+		79
 	],
 	"./nmi": [
-		447,
+		449,
 		46
 	],
 	"./nmi/": [
-		447,
+		449,
 		46
 	],
 	"./nmi/index": [
-		447,
+		449,
 		46
 	],
 	"./nmi/index.ts": [
-		447,
+		449,
 		46
 	],
-	"./pay_com": [
-		437,
+	"./nuvei": [
+		450,
 		47
+	],
+	"./nuvei/": [
+		450,
+		47
+	],
+	"./nuvei/index": [
+		450,
+		47
+	],
+	"./nuvei/index.ts": [
+		450,
+		47
+	],
+	"./nuvei/types": [
+		746,
+		495
+	],
+	"./nuvei/types.ts": [
+		746,
+		495
+	],
+	"./pay_com": [
+		439,
+		48
 	],
 	"./pay_com/": [
-		437,
-		47
+		439,
+		48
 	],
 	"./pay_com/index": [
-		437,
-		47
+		439,
+		48
 	],
 	"./pay_com/index.ts": [
-		437,
-		47
+		439,
+		48
 	],
 	"./payfurl": [
-		435,
-		57
+		437,
+		58
 	],
 	"./payfurl/": [
-		435,
-		57
+		437,
+		58
 	],
 	"./payfurl/index": [
-		435,
-		57
+		437,
+		58
 	],
 	"./payfurl/index.ts": [
-		435,
-		57
+		437,
+		58
 	],
 	"./razorpay": [
-		500,
+		504,
 		42
 	],
 	"./razorpay/": [
-		500,
+		504,
 		42
 	],
 	"./razorpay/index": [
-		500,
+		504,
 		42
 	],
 	"./razorpay/index.ts": [
-		500,
+		504,
 		42
 	],
 	"./spreedly": [
-		438,
-		73
+		440,
+		74
 	],
 	"./spreedly/": [
-		438,
-		73
+		440,
+		74
 	],
 	"./spreedly/index": [
-		438,
-		73
+		440,
+		74
 	],
 	"./spreedly/index.ts": [
-		438,
-		73
+		440,
+		74
 	],
 	"./spreedly_global": [
-		439,
-		74
+		441,
+		75
 	],
 	"./spreedly_global/": [
-		439,
-		74
+		441,
+		75
 	],
 	"./spreedly_global/index": [
-		439,
-		74
+		441,
+		75
 	],
 	"./spreedly_global/index.ts": [
-		439,
-		74
+		441,
+		75
 	],
 	"./stripe": [
-		425,
-		59
+		427,
+		60
 	],
 	"./stripe/": [
-		425,
-		59
+		427,
+		60
 	],
 	"./stripe/index": [
-		425,
-		59
+		427,
+		60
 	],
 	"./stripe/index.ts": [
-		425,
-		59
+		427,
+		60
 	],
 	"./vantiv": [
-		442,
-		75
+		444,
+		76
 	],
 	"./vantiv/": [
-		442,
-		75
+		444,
+		76
 	],
 	"./vantiv/index": [
-		442,
-		75
+		444,
+		76
 	],
 	"./vantiv/index.ts": [
-		442,
-		75
+		444,
+		76
 	],
 	"./worldpay": [
-		432,
-		61
+		434,
+		62
 	],
 	"./worldpay/": [
-		432,
-		61
+		434,
+		62
 	],
 	"./worldpay/index": [
-		432,
-		61
+		434,
+		62
 	],
 	"./worldpay/index.ts": [
-		432,
-		61
+		434,
+		62
 	]
 };
 function webpackAsyncContext(req) {
@@ -497,5 +521,5 @@ function webpackAsyncContext(req) {
 webpackAsyncContext.keys = function webpackAsyncContextKeys() {
 	return Object.keys(map);
 };
-webpackAsyncContext.id = 737;
+webpackAsyncContext.id = 741;
 module.exports = webpackAsyncContext;

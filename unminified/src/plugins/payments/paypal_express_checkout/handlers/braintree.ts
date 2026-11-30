@@ -6,6 +6,7 @@ import IframeClientLoader from '@/hosted_fields/host/iframe-client-loader';
 import {Master as M} from '@/hosted_fields/common/enums';
 import Ids from '@/constants/ids';
 import Helpers from '@/helpers';
+import {splitFullName} from '@/utils/name';
 
 export default class BraintreePaypalHandler extends PaypalHandler {
   private bInstance: any;
@@ -184,6 +185,7 @@ export default class BraintreePaypalHandler extends PaypalHandler {
       firstName: pp.firstName,
       lastName: pp.lastName,
       email: pp.email,
+      ...(pp.phone ? {phone: pp.phone} : {}),
     };
     if (pp.billingAddress) {
       out.billing_address = {
@@ -193,7 +195,6 @@ export default class BraintreePaypalHandler extends PaypalHandler {
         addressLine1: pp.billingAddress.line1,
         addressLine2: pp.billingAddress.line2,
         zip: pp.billingAddress.postalCode,
-        stateCode: pp.billingAddress.state,
         city: pp.billingAddress.city,
         countryCode: pp.billingAddress.countryCode,
       };
@@ -221,8 +222,8 @@ export default class BraintreePaypalHandler extends PaypalHandler {
         else out.shipping_address.stateCode = pp.shippingAddress.state;
       }
 
-      let names = pp.shippingAddress.recipientName && pp.shippingAddress.recipientName.split(' ');
-      if (names && names.length > 1) {
+      const names = splitFullName(pp.shippingAddress.recipientName);
+      if (names.length) {
         out.shipping_address.firstName = names[0];
         out.shipping_address.lastName = names[1];
       }

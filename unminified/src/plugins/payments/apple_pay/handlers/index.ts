@@ -64,7 +64,8 @@ export default class ApplepayHandler extends PaymentIntentHandler implements App
         gateway === Gateway.VANTIV ||
         gateway === Gateway.WORLDPAY ||
         gateway === Gateway.MOYASAR ||
-        gateway === Gateway.STRIPE
+        gateway === Gateway.STRIPE ||
+        gateway === Gateway.Nuvei
       ) {
         return true;
       }
@@ -304,6 +305,8 @@ export default class ApplepayHandler extends PaymentIntentHandler implements App
       case Gateway.MOYASAR:
         return this.getCommonHandler(paymentIntent);
       case Gateway.MOLLIE:
+        return this.getCommonHandler(paymentIntent);
+      case Gateway.Nuvei:
         return this.getCommonHandler(paymentIntent);
       default:
         return this.getCommonHandler(paymentIntent, true);

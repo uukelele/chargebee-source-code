@@ -1,6 +1,7 @@
 import {ResponseInnerMessage} from '@/hosted_fields/common/types';
 import PluginInterface from '@/plugins/core/interface';
 import {RetryErrorData} from '@/utils/retry-mechanism';
+import {CaptchaLogIds} from '@/captcha/captcha-ids';
 
 export enum CaptchaProviderName {
   GOOGLE_RECAPTCHA = 'google_recaptcha',
@@ -25,4 +26,5 @@ export interface CaptchaPluginInterface extends PluginInterface {
   initialize(options: RecaptchaOptions): Promise<ResponseInnerMessage>;
   generateToken(action?: string): Promise<string | undefined>;
   getErrors: () => RetryErrorData[];
+  getLogIds?: () => CaptchaLogIds | {};
 }

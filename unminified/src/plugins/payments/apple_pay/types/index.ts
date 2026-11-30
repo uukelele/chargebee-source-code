@@ -62,6 +62,7 @@ export interface StripePaymentEvent {
   complete?: (status: string) => void;
   payerName?: string;
   payerEmail?: string;
+  payerPhone?: string;
   walletName?: string;
   shippingAddress?: StripeShippingAddress | StripeAddressDetails;
   shippingOption?: StripeShippingOption;

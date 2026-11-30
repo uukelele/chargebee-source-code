@@ -16,6 +16,19 @@ export default class DLocalPixHandler extends PixHandler {
     this.isIframeMode = handler.isIframeMode;
   }
 
+  // Sends paymentInfo.lineItems as the confirm's top-level lineItems: chargebee-app reads the plan line's name for
+  // the statement descriptor's {{plan.name}}, which dLocal sends as the Pix Automático enrollment description.
+  initPayment(): Promise<any> {
+    const lineItems = this.paymentInfo && this.paymentInfo.lineItems;
+    return super
+      .initPayment()
+      .then((data) =>
+        Array.isArray(lineItems) && lineItems.length
+          ? {...data, lineItems: lineItems.map((lineItem) => ({...(lineItem as Record<string, unknown>)}))}
+          : data
+      );
+  }
+
   protected handlePaymentAttempt(paymentAttempt: PaymentAttempt): Promise<any> {
     switch (paymentAttempt.status) {
       case PaymentAttemptStatus.REQUIRES_REDIRECTION:

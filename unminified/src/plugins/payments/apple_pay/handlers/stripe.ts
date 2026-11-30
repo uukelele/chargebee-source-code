@@ -22,6 +22,7 @@ import {
 import {mountApplePayButton} from '../utils';
 import {isStripeV3Available, getStripe} from '@/utils/payments/stripe';
 import {createStripe} from '@/utils/payments/stripe-instance';
+import {splitFullName} from '@/utils/name';
 
 export default class StripeApplePayHandler extends ApplepayHandler {
   private gatewayCredential: StripeGatewayCredential;
@@ -66,7 +67,7 @@ export default class StripeApplePayHandler extends ApplepayHandler {
       return {};
     }
 
-    const names = shippingAddress.recipient ? shippingAddress.recipient.split(' ') : [];
+    const names = splitFullName(shippingAddress.recipient);
 
     const _shippingAddress = {
       firstName: names[0] || '',
@@ -87,7 +88,7 @@ export default class StripeApplePayHandler extends ApplepayHandler {
       return {};
     }
 
-    const names = addressDetails.name ? addressDetails.name.split(' ') : [];
+    const names = splitFullName(addressDetails.name);
     const address: StripeAddress = addressDetails.address;
     const addressTransformer = {
       firstName: names[0] || '',
@@ -111,7 +112,7 @@ export default class StripeApplePayHandler extends ApplepayHandler {
     // Safely extract values from stripePaymentEvent if it exists
     if (this.stripePaymentEvent) {
       if (this.stripePaymentEvent.payerName) {
-        names = this.stripePaymentEvent.payerName.split(' ');
+        names = splitFullName(this.stripePaymentEvent.payerName);
       }
 
       if (this.stripePaymentEvent.shippingAddress) {
@@ -143,6 +144,9 @@ export default class StripeApplePayHandler extends ApplepayHandler {
         firstName: names[0] || '',
         lastName: names[1] || '',
         email: _email,
+        ...(this.stripePaymentEvent && this.stripePaymentEvent.payerPhone
+          ? {phone: this.stripePaymentEvent.payerPhone}
+          : {}),
       },
     };
     if (
@@ -281,6 +285,7 @@ export default class StripeApplePayHandler extends ApplepayHandler {
       displayItems: options && options.displayItems,
       requestPayerName: options && options.requestPayerName,
       requestPayerEmail: options && options.requestPayerEmail,
+      ...(options && options.requestPayerPhone ? {requestPayerPhone: true} : {}),
       requestShipping: options && options.requestShipping,
       shippingOptions:
         options &&

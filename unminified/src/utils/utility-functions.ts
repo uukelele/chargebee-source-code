@@ -46,12 +46,15 @@ export function jsonify(data) {
     return data;
   }
   try {
-    let obj = JSON.parse(JSON.stringify(data));
-    obj = {
-      ...obj,
-      message: data.message,
-      name: data.name,
-    };
+    const obj = JSON.parse(JSON.stringify(data));
+    // Error message and name are not enumerable, so copy them. Skip them when absent:
+    // after flattening they would otherwise be logged as the text "undefined".
+    if (data.message != null) {
+      obj.message = data.message;
+    }
+    if (data.name != null) {
+      obj.name = data.name;
+    }
     return obj;
   } catch (e) {
     if (debugMode()) {

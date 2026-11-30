@@ -54,11 +54,24 @@ export default class BraintreeGooglePayHandler extends AbstractGooglePayHandler 
     return this.braintreeGpayInstance.createPaymentDataRequest({
       shippingAddressRequired: paymentRequestOptions.requestShippingAddress || false,
       emailRequired: paymentRequestOptions.requestPayerEmail || false,
+      ...(paymentRequestOptions.requestShippingAddress && paymentRequestOptions.requestPayerPhone
+        ? {shippingAddressParameters: {phoneNumberRequired: true}}
+        : {}),
       allowedPaymentMethods: [
         {
           type: 'CARD',
           parameters: {
-            billingAddressRequired: paymentRequestOptions.requestBillingAddress || false,
+            billingAddressRequired: !!(
+              paymentRequestOptions.requestBillingAddress || paymentRequestOptions.requestPayerPhone
+            ),
+            ...(paymentRequestOptions.requestBillingAddress || paymentRequestOptions.requestPayerPhone
+              ? {
+                  billingAddressParameters: {
+                    format: paymentRequestOptions.requestBillingAddress ? 'FULL' : 'MIN',
+                    ...(paymentRequestOptions.requestPayerPhone ? {phoneNumberRequired: true} : {}),
+                  },
+                }
+              : {}),
           },
         },
       ],
