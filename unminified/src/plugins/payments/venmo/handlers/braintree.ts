@@ -7,6 +7,7 @@ import {Master as M} from '@/hosted_fields/common/enums';
 import Ids from '@/constants/ids';
 import VenmoHandlerUtil from '@/plugins/payments/venmo/handlers/utils';
 import errors from '@/hosted_fields/common/errors';
+import {MessageActionTimeouts} from '@/constants/enums';
 
 export default class BraintreeVenmoHandler extends VenmoHandler {
   private approvedPayload: any;
@@ -146,7 +147,7 @@ export default class BraintreeVenmoHandler extends VenmoHandler {
           data: payload,
         },
         Ids.MASTER_FRAME,
-        {timeout: 10000}
+        {timeout: MessageActionTimeouts.BRAINTREE_SERVER_ACTION}
       )
     );
   }

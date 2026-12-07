@@ -6,6 +6,7 @@ import IframeClientLoader from '@/hosted_fields/host/iframe-client-loader';
 import {Master as M} from '@/hosted_fields/common/enums';
 import Ids from '@/constants/ids';
 import Helpers from '@/helpers';
+import {MessageActionTimeouts} from '@/constants/enums';
 import {splitFullName} from '@/utils/name';
 
 export default class BraintreePaypalHandler extends PaypalHandler {
@@ -133,7 +134,7 @@ export default class BraintreePaypalHandler extends PaypalHandler {
           data: payload,
         },
         Ids.MASTER_FRAME,
-        {timeout: 10000}
+        {timeout: MessageActionTimeouts.BRAINTREE_SERVER_ACTION}
       )
     );
   }

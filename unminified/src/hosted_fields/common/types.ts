@@ -38,6 +38,7 @@ export interface ResponseInnerMessage {}
 export type CbToken = {
   token: string;
   vaultToken?: string;
+  tmpToken?: string; // gateway token for confirm when the Chargebee token was skipped
   additional_information?: TokenizationResponseAdditionalInfo;
 };
 

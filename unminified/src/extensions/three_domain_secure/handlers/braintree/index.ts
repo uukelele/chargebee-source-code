@@ -27,6 +27,7 @@ import {Address} from '@/plugins/three_domain_secure/types';
 import DeviceDataHelpers from '@/helpers/device-data';
 import {constructPaymentIntentApiPayload} from '@/internal/common/utils';
 import * as QS from 'qs';
+import {MessageActionTimeouts} from '@/constants/enums';
 
 export default class Braintree3DSHandler extends Abstract3DSHandler {
   private braintreeInstance: any;
@@ -76,7 +77,7 @@ export default class Braintree3DSHandler extends Abstract3DSHandler {
           data: payload,
         },
         Ids.MASTER_FRAME,
-        {timeout: 10000}
+        {timeout: MessageActionTimeouts.BRAINTREE_SERVER_ACTION}
       )
     );
   }
@@ -327,7 +328,8 @@ export default class Braintree3DSHandler extends Abstract3DSHandler {
             paymentIntentId: this.getPaymentIntent().id,
           },
         },
-        Ids.MASTER_FRAME
+        Ids.MASTER_FRAME,
+        {timeout: MessageActionTimeouts.BRAINTREE_SERVER_ACTION}
       )
     ) as Promise<Braintree.RetrievePaymentMethodNonceResponse>;
   }
@@ -398,8 +400,15 @@ export default class Braintree3DSHandler extends Abstract3DSHandler {
   }
 
   handlePayment(): void {
-    this.checkNLoadScript()
-      .then(() => this.generateClientToken())
+    // Start the client token request while the Braintree SDK scripts download, instead of
+    // after. The token result is consumed only once the scripts settle, so script-load errors
+    // still surface first and a fast token failure cannot trigger a retry that re-injects
+    // scripts which are still loading (loadScript does not dedupe in-flight loads).
+    const scriptsLoaded = this.checkNLoadScript();
+    const clientToken = Promise.resolve().then(() => this.generateClientToken());
+    clientToken.catch(() => undefined); // handled below; avoids an unhandled rejection while scripts load
+    scriptsLoaded
+      .then(() => clientToken)
       .then((resp: Braintree.ClientTokenResponse) => {
         this.tokenResponse = resp;
         return this.createBraintreeClientInstance(resp.client_token);

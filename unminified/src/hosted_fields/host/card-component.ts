@@ -660,6 +660,7 @@ export default class CardComponent implements CardComponentInterface {
         return this.tokenize({
           paymentIntent,
           ...additionalData,
+          skipCbToken: true,
         });
       })
       .then((_tokenObj: any) => {
@@ -670,6 +671,7 @@ export default class CardComponent implements CardComponentInterface {
 
         const paymentInfo: PaymentInfo = {
           cbToken,
+          tmpToken: tokenObj.tmpToken,
           additionalData,
         };
 

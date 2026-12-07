@@ -15,6 +15,7 @@ import Ids from '@/constants/ids';
 import {ButtonOption, PaymentData, PaymentRequestOptions} from '@/plugins/payments/google_pay/types';
 import {constructPaymentIntentApiPayload} from '@/internal/common/utils';
 import LightBox from '@/extensions/three_domain_secure/common/lightbox';
+import {MessageActionTimeouts} from '@/constants/enums';
 import {splitFullName} from '@/utils/name';
 
 export default abstract class AbstractGooglePayHandler {
@@ -254,7 +255,7 @@ export default abstract class AbstractGooglePayHandler {
           data: payload,
         },
         Ids.MASTER_FRAME,
-        {timeout: 10000}
+        {timeout: MessageActionTimeouts.BRAINTREE_SERVER_ACTION}
       )
     );
   }

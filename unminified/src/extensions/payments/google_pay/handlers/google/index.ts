@@ -11,7 +11,7 @@ import Errors, {CbError, ErrorType} from '@/hosted_fields/common/errors';
 import {ButtonOption, PaymentData, PaymentRequestOptions} from '@/plugins/payments/google_pay/types';
 import {safeGet, jsonify, isObjectEmpty, gwJsonify} from '@/utils/utility-functions';
 import {createAdyenInstance, adyenHandlePaymentAttempt} from '@/utils/payments/adyen';
-import {createStripe} from '@/utils/payments/stripe-instance';
+import {createStripe, isTestStripePublishableKey} from '@/utils/payments/stripe-instance';
 import {worldpayGPayDDC, worldpayHandleRequiresChallenge} from '@/utils/payments/worldpay';
 import IframeClientLoader from '@/hosted_fields/host/iframe-client-loader';
 import {Master as M} from '@/hosted_fields/common/enums';
@@ -195,6 +195,15 @@ export default class DirectGooglePayHandler extends AbstractGooglePayHandler {
       paymentDataRequest.transactionInfo.countryCode = countryCode;
     }
     return paymentDataRequest;
+  }
+
+  // A Stripe test key means TEST even when the site name lacks -test (sandbox migration sites).
+  // Everything else, including live keys, keeps the site-name check.
+  protected getEnvironment(): string {
+    const isStripe = this.getPaymentIntent().gateway === Gateway.STRIPE;
+    const publishableKey = this.gatewayCredential && this.gatewayCredential.publishable_key;
+    if (isStripe && isTestStripePublishableKey(publishableKey) === true) return 'TEST';
+    return super.getEnvironment();
   }
 
   private createGooglePaymentClient(): any {

@@ -122,6 +122,17 @@ export enum PaymentRedirectTimeouts {
 }
 
 // values in milliseconds
+// Reply timeouts for host -> master frame actions. The timer covers the full round trip
+// (postMessage, network request, gateway call, reply), so actions that call a gateway
+// server-side need a budget well above the default 10s.
+// BRAINTREE_SERVER_ACTION covers the Braintree client token and payment method nonce calls.
+// 60s covers the slowest observed path (captcha retries, ~35s) with margin, without leaving
+// shoppers on a long spinner when a reply is truly lost.
+export enum MessageActionTimeouts {
+  BRAINTREE_SERVER_ACTION = 60000,
+}
+
+// values in milliseconds
 export enum ThreeDSPollingTimeouts {
   DEFAULT = 600000,
 }

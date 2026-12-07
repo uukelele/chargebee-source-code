@@ -14,6 +14,7 @@ export interface ApiActionInterface {
   recaptcha?: boolean;
   skipBusinessEntityId?: boolean;
   skipBrandId?: boolean;
+  sameOrigin?: boolean; // call the JS domain when EnvConstants.SAME_ORIGIN_API is on (see ApiClient)
 }
 
 export interface ApiClientInterface {

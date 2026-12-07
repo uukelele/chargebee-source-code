@@ -8,6 +8,8 @@ export default class EnvConstants {
   // @ts-ignore
   static readonly STATIC_DOMAIN = __STATIC_DOMAIN__;
   // @ts-ignore
+  static readonly SAME_ORIGIN_API: boolean = __SAME_ORIGIN_API__;
+  // @ts-ignore
   static readonly COMPONENTS: ComponentImplEnvironmentConfigurationMap = __COMPONENTS__;
   // @ts-ignore
   static readonly ASSET_PATH = `${__JS_DOMAIN__}${__PUBLIC_PATH__}`;

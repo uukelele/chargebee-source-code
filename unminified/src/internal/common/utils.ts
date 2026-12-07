@@ -36,8 +36,23 @@ export const loadScriptUsingPredicate = (url, predicate, namespace?): Promise<bo
     if (predicate() == true) {
       resolve(true);
     } else {
-      let timeout = window.setTimeout(() => reject(Errors.scriptLoadError), 50000);
+      const startTime = new Date().getTime();
+      let scriptLoaded = false;
+      // The rejection carries no detail, so log which script failed and how.
+      const logFailure = (reason: 'error' | 'timeout') =>
+        Helpers.sendKVL({
+          action: 'script_load_error',
+          script_url: url,
+          reason,
+          script_loaded: scriptLoaded,
+          time_taken: new Date().getTime() - startTime,
+        });
+      let timeout = window.setTimeout(() => {
+        logFailure('timeout');
+        reject(Errors.scriptLoadError);
+      }, 50000);
       const onload = () => {
+        scriptLoaded = true;
         if (predicate() == true) {
           clearTimeout(timeout);
           window.setTimeout(() => resolve(true), 100);
@@ -46,6 +61,8 @@ export const loadScriptUsingPredicate = (url, predicate, namespace?): Promise<bo
         }
       };
       const onerror = () => {
+        clearTimeout(timeout);
+        logFailure('error');
         reject(Errors.scriptLoadError);
       };
       loadScriptWithoutPredicate(url, onload, onerror, namespace);

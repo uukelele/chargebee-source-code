@@ -144,6 +144,7 @@ export type PaymentInfo = {
   card?: CardInfo; // Raw card details
   tokenizer?: Function;
   cbToken?: string; // Chargebee Temp token
+  tmpToken?: string; // Gateway temp token (used instead of cbToken)
   cardComponent?: string;
   additionalData?: AdditionalData;
   retainPaymentMethod?: boolean;

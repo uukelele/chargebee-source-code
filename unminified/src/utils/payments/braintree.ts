@@ -5,6 +5,7 @@ import {Master as M} from '@/hosted_fields/common/enums';
 import Ids from '@/constants/ids';
 import {Braintree} from '@/extensions/three_domain_secure/handlers/braintree/types';
 import Errors, {CbError} from '@/hosted_fields/common/errors';
+import {MessageActionTimeouts} from '@/constants/enums';
 
 declare global {
   interface Window {
@@ -117,7 +118,7 @@ const BraintreeUtils = {
           data: payload,
         },
         Ids.MASTER_FRAME,
-        {timeout: 10000}
+        {timeout: MessageActionTimeouts.BRAINTREE_SERVER_ACTION}
       )
     );
   },

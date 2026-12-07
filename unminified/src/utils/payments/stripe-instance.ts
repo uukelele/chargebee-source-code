@@ -7,3 +7,12 @@ export const createStripe = (publishableKey: string, apiVersion?: string, option
   const stripeOptions = apiVersion ? {...options, apiVersion} : options;
   return stripeOptions ? window['Stripe'](publishableKey, stripeOptions) : window['Stripe'](publishableKey);
 };
+
+// Reads test/live mode from the Stripe publishable key prefix (pk_test_ / pk_live_).
+// Returns undefined when the key is absent or not a Stripe publishable key.
+export function isTestStripePublishableKey(key: string): boolean | undefined {
+  if (!key || typeof key !== 'string') return undefined;
+  if (key.startsWith('pk_test_')) return true;
+  if (key.startsWith('pk_live_')) return false;
+  return undefined;
+}

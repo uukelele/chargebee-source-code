@@ -20,6 +20,7 @@ import {Master as M} from '@/hosted_fields/common/enums';
 import Ids from '@/constants/ids';
 export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
   private stripeV3: any;
+  private stripeReady: Promise<any>;
   private publishableKey: string;
   private stripeApiVersion?: string;
 
@@ -32,7 +33,7 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
     const hasTokenizer = !!this.paymentInfo.tokenizer;
     const hasRawCard = !!this.paymentInfo.card;
     const hasReferenceId = !!this.getReferenceId();
-    const hasCbToken = !!this.paymentInfo.cbToken;
+    const hasCbToken = !!(this.paymentInfo.cbToken || this.paymentInfo.tmpToken);
     const hadPaymentComponent = !!this.paymentInfo.paymentComponent;
 
     if (!hasElements && !hasTokenizer && !hasRawCard && !hasReferenceId && !hasCbToken && !hadPaymentComponent) {
@@ -51,7 +52,17 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
   }
 
   handlePayment(): void {
-    this.checkNLoadScript()
+    // The credential fetch and Stripe.js load run alongside confirm instead of before it. Only the
+    // raw-card flow needs Stripe.js before confirming; the others wait for it only if a challenge
+    // has to be driven through Stripe.js (see handleAction).
+    this.stripeReady = this.checkNLoadScript();
+    // Logged here because a frictionless payment never waits on it. A raw card or a challenge that
+    // waits on it also fails the payment with this error.
+    this.stripeReady.catch((error) => {
+      this.kvl({action: 'stripe_js_load_failed', gw: 'stripe', error: error && error.message});
+    });
+    const beforeConfirm = this.paymentInfo.card ? this.stripeReady : Promise.resolve(true);
+    beforeConfirm
       .then(() => {
         if (this.paymentInfo.element) {
           return this.elementFlow();
@@ -61,7 +72,7 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
           return this.cardFlow();
         } else if (this.getReferenceId()) {
           return this.referenceIdFlow();
-        } else if (this.paymentInfo.cbToken) {
+        } else if (this.paymentInfo.cbToken || this.paymentInfo.tmpToken) {
           return this.cbTokenFlow();
         } else if (this.paymentInfo.paymentComponent) {
           return this.paymentComponentFlow();
@@ -126,7 +137,7 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
   private cbTokenFlow(): Promise<any> {
     const payload: ConfirmApiInputPayload = {
       ...this.getAdditionalParams(),
-      cbToken: this.paymentInfo.cbToken,
+      ...(this.paymentInfo.tmpToken ? {tmpToken: this.paymentInfo.tmpToken} : {cbToken: this.paymentInfo.cbToken}),
     };
 
     if (this.paymentInfo.cardComponent) payload.cardComponent = this.paymentInfo.cardComponent;
@@ -173,8 +184,10 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
       return this.handleRedirectMode(payload);
     }
 
-    if (payload && payload.obj_type === 'setup_intent') return this.stripeHandleCardSetup(payload);
-    else return this.stripeHandleCardAction(payload);
+    return (this.stripeReady || Promise.resolve(true)).then(() => {
+      if (payload && payload.obj_type === 'setup_intent') return this.stripeHandleCardSetup(payload);
+      return this.stripeHandleCardAction(payload);
+    });
   }
 
   /*
@@ -340,14 +353,13 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
     });
   }
 
+  // Stripe.js v2 is only used by the raw-card flow (`Stripe.card.createToken`), so other flows
+  // skip the v2 download and its channel iframe.
   private checkNLoadScript() {
+    const needsV2 = !!(this.paymentInfo && this.paymentInfo.card);
     let promises: Promise<any>[] = [this.fetchPublishableKey()];
-    let requiredJS = {
-      v2: !this.isStripeV2Available(),
-      v3: !!!this.isStripeV3Available(),
-    };
 
-    if (requiredJS.v2) {
+    if (needsV2 && !this.isStripeV2Available()) {
       promises.push(
         loadScriptUsingPredicate('https://js.stripe.com/v2/', () => {
           return !!this.isStripeV2Available();
@@ -355,7 +367,7 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
       );
     }
 
-    if (requiredJS.v3) {
+    if (!this.isStripeV3Available()) {
       promises.push(
         loadScriptUsingPredicate('https://js.stripe.com/v3/', () => {
           return !!this.isStripeV3Available();
@@ -366,7 +378,9 @@ export default class Stripe3DSHandler extends AbstractThreeDSecureHandler {
     return new Promise((resolve, reject) => {
       Promise.all(promises)
         .then((args) => {
-          this.getStripe().setPublishableKey(args[0]);
+          if (needsV2) {
+            this.getStripe().setPublishableKey(args[0]);
+          }
           this.stripeV3 = createStripe(args[0], this.stripeApiVersion);
           resolve(true);
         })
