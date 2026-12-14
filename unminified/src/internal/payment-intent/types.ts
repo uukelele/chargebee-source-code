@@ -313,6 +313,7 @@ export enum Gateway {
 
 export interface Vault {
   encrypted_card?: string;
+  skip_reason?: string;
 }
 
 export interface ConfirmApiInputPayload extends AdditionalData {

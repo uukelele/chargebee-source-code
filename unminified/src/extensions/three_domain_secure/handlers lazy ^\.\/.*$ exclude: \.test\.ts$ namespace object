@@ -12,32 +12,32 @@ var map = {
 	"./Common/Factory/HandlerFactory": [
 		567,
 		9,
-		358
+		360
 	],
 	"./Common/Factory/HandlerFactory.ts": [
 		567,
 		9,
-		358
+		360
 	],
 	"./Common/RawCard3DSHandler": [
 		445,
 		9,
-		408
+		409
 	],
 	"./Common/RawCard3DSHandler.ts": [
 		445,
 		9,
-		408
+		409
 	],
 	"./Common/UnifiedGatewaySDKHandler": [
 		446,
 		9,
-		409
+		410
 	],
 	"./Common/UnifiedGatewaySDKHandler.ts": [
 		446,
 		9,
-		409
+		410
 	],
 	"./Common/index": [
 		372,
@@ -51,19 +51,19 @@ var map = {
 	],
 	"./Common/types": [
 		423,
-		491
+		492
 	],
 	"./Common/types.ts": [
 		423,
-		491
+		492
 	],
 	"./abstract": [
 		318,
-		407
+		408
 	],
 	"./abstract.ts": [
 		318,
-		407
+		408
 	],
 	"./adyen": [
 		428,
@@ -90,12 +90,12 @@ var map = {
 		64
 	],
 	"./adyen/types": [
-		744,
-		492
+		746,
+		493
 	],
 	"./adyen/types.ts": [
-		744,
-		492
+		746,
+		493
 	],
 	"./bank_of_america": [
 		436,
@@ -123,11 +123,11 @@ var map = {
 	],
 	"./bluesnap/BluesnapGatewayConfig": [
 		505,
-		419
+		420
 	],
 	"./bluesnap/BluesnapGatewayConfig.ts": [
 		505,
-		419
+		420
 	],
 	"./bluesnap/index": [
 		432,
@@ -138,12 +138,12 @@ var map = {
 		59
 	],
 	"./bluesnap/types": [
-		745,
-		493
+		747,
+		494
 	],
 	"./bluesnap/types.ts": [
-		745,
-		493
+		747,
+		494
 	],
 	"./braintree": [
 		429,
@@ -168,20 +168,20 @@ var map = {
 	"./braintree/redirect": [
 		259,
 		7,
-		420
+		421
 	],
 	"./braintree/redirect.ts": [
 		259,
 		7,
-		420
+		421
 	],
 	"./braintree/types": [
 		358,
-		494
+		495
 	],
 	"./braintree/types.ts": [
 		358,
-		494
+		495
 	],
 	"./chargebee_payments": [
 		442,
@@ -368,12 +368,12 @@ var map = {
 		47
 	],
 	"./nuvei/types": [
-		746,
-		495
+		748,
+		496
 	],
 	"./nuvei/types.ts": [
-		746,
-		495
+		748,
+		496
 	],
 	"./pay_com": [
 		439,
@@ -521,5 +521,5 @@ function webpackAsyncContext(req) {
 webpackAsyncContext.keys = function webpackAsyncContextKeys() {
 	return Object.keys(map);
 };
-webpackAsyncContext.id = 741;
+webpackAsyncContext.id = 743;
 module.exports = webpackAsyncContext;

@@ -28,6 +28,29 @@ export default class UpiHandler extends PaymentIntentHandler implements UpiPayme
       shippingAddress: this.getShippingAddress(),
     };
 
+    // Only dLocal UPI opens an AutoPay mandate on its own (a trial, nothing due) and needs its cadence,
+    // as Pix does. Checkout's portal also sets the flag for every method on a subscription-level add, so
+    // it is gated here rather than trusted: other UPI gateways have no mandate-only path.
+    const isDlocal = (this.getPaymentIntent().gateway || '').toLowerCase() === Gateway.DLOCAL;
+
+    if (
+      isDlocal &&
+      this.paymentInfo.additionalData &&
+      this.paymentInfo.additionalData.allowPaylessPaymentMethodAddition
+    ) {
+      paymentData.allowPaylessPaymentMethodAddition = true;
+    }
+
+    const subscription = this.paymentInfo.additionalData && this.paymentInfo.additionalData.subscription;
+    if (isDlocal && subscription && subscription.frequencyUnit) {
+      paymentData.subscription = {
+        frequencyUnit: subscription.frequencyUnit,
+        frequencyPeriod: subscription.frequencyPeriod,
+        startDate: subscription.startDate,
+        endDate: subscription.endDate,
+      };
+    }
+
     if (this.paymentInfo.customer.first_name) {
       paymentData.customer.firstName = this.paymentInfo.customer.first_name;
     }

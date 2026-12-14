@@ -148,6 +148,7 @@ export namespace Master {
     // Captcha
     InitializeCaptcha = 'InitializeCaptcha',
     GenerateCaptchaToken = 'GenerateCaptchaToken',
+    GetCaptchaLogIds = 'GetCaptchaLogIds',
 
     // Amazon Payments
     FetchAmazonPayButtonSignature = 'FetchAmazonPayButtonSignature',

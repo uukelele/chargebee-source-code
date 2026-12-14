@@ -1429,6 +1429,14 @@ export default class CbInstance {
     );
   }
 
+  // cap_page_id, cap_attempt_id and cap_try of the latest token request. Empty when captcha is not set up.
+  /** @internal */
+  getCaptchaLogIds(): Promise<any> {
+    return IframeClientLoader.then((cbIframeClient) =>
+      cbIframeClient.send({action: Master.Actions.GetCaptchaLogIds, data: {}}, Ids.MASTER_FRAME)
+    );
+  }
+
   /** @internal */
   skipPopup(paymentType: string, options: PaymentOptions) {
     if (paymentType == 'payconiq_by_bancontact' && !(options.paymentInfo && options.paymentInfo.useGateway)) {

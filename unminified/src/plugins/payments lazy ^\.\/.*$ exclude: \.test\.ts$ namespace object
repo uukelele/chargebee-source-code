@@ -2,24 +2,24 @@ var map = {
 	"./_stripe_qr_poll/handler": [
 		471,
 		9,
-		359
+		361
 	],
 	"./_stripe_qr_poll/handler.ts": [
 		471,
 		9,
-		359
+		361
 	],
 	"./_stripe_real_time_apm/handler": [
 		337,
 		9,
 		5,
-		416
+		417
 	],
 	"./_stripe_real_time_apm/handler.ts": [
 		337,
 		9,
 		5,
-		416
+		417
 	],
 	"./affirm_pay/actions": [
 		615,
@@ -42,14 +42,14 @@ var map = {
 		135
 	],
 	"./affirm_pay/actions/interface": [
-		747,
+		749,
 		9,
-		496
+		497
 	],
 	"./affirm_pay/actions/interface.ts": [
-		747,
+		749,
 		9,
-		496
+		497
 	],
 	"./affirm_pay/api": [
 		472,
@@ -82,14 +82,14 @@ var map = {
 		89
 	],
 	"./affirm_pay/handlers/adyen": [
-		748,
+		750,
 		9,
-		371
+		372
 	],
 	"./affirm_pay/handlers/adyen.ts": [
-		748,
+		750,
 		9,
-		371
+		372
 	],
 	"./affirm_pay/handlers/index": [
 		390,
@@ -122,14 +122,14 @@ var map = {
 		82
 	],
 	"./affirm_pay/loader/interface": [
-		749,
+		751,
 		9,
-		497
+		498
 	],
 	"./affirm_pay/loader/interface.ts": [
-		749,
+		751,
 		9,
-		497
+		498
 	],
 	"./affirm_pay/types": [
 		616,
@@ -172,14 +172,14 @@ var map = {
 		136
 	],
 	"./after_pay/actions/interface": [
-		750,
+		752,
 		9,
-		498
+		499
 	],
 	"./after_pay/actions/interface.ts": [
-		750,
+		752,
 		9,
-		498
+		499
 	],
 	"./after_pay/api": [
 		473,
@@ -212,14 +212,14 @@ var map = {
 		90
 	],
 	"./after_pay/handlers/adyen": [
-		751,
+		753,
 		9,
-		372
+		373
 	],
 	"./after_pay/handlers/adyen.ts": [
-		751,
+		753,
 		9,
-		372
+		373
 	],
 	"./after_pay/handlers/index": [
 		391,
@@ -252,14 +252,14 @@ var map = {
 		83
 	],
 	"./after_pay/loader/interface": [
-		752,
+		754,
 		9,
-		499
+		500
 	],
 	"./after_pay/loader/interface.ts": [
-		752,
+		754,
 		9,
-		499
+		500
 	],
 	"./after_pay/types": [
 		618,
@@ -302,14 +302,14 @@ var map = {
 		137
 	],
 	"./alipay/actions/interface": [
-		753,
+		755,
 		9,
-		500
+		501
 	],
 	"./alipay/actions/interface.ts": [
-		753,
+		755,
 		9,
-		500
+		501
 	],
 	"./alipay/api": [
 		474,
@@ -342,28 +342,28 @@ var map = {
 		212
 	],
 	"./alipay/handlers/adyen": [
-		754,
+		756,
 		9,
 		1,
 		2,
-		383
+		384
 	],
 	"./alipay/handlers/adyen.ts": [
-		754,
+		756,
 		9,
 		1,
 		2,
-		383
+		384
 	],
 	"./alipay/handlers/checkout_com": [
-		755,
+		757,
 		9,
-		446
+		447
 	],
 	"./alipay/handlers/checkout_com.ts": [
-		755,
+		757,
 		9,
-		446
+		447
 	],
 	"./alipay/handlers/index": [
 		350,
@@ -376,14 +376,14 @@ var map = {
 		212
 	],
 	"./alipay/handlers/stripe": [
-		756,
+		758,
 		9,
-		447
+		448
 	],
 	"./alipay/handlers/stripe.ts": [
-		756,
+		758,
 		9,
-		447
+		448
 	],
 	"./alipay/loader": [
 		518,
@@ -406,14 +406,14 @@ var map = {
 		138
 	],
 	"./alipay/loader/interface": [
-		757,
+		759,
 		9,
-		501
+		502
 	],
 	"./alipay/loader/interface.ts": [
-		757,
+		759,
 		9,
-		501
+		502
 	],
 	"./alipay/types": [
 		620,
@@ -456,14 +456,14 @@ var map = {
 		139
 	],
 	"./alipay_hk/actions/interface": [
-		758,
+		760,
 		9,
-		502
+		503
 	],
 	"./alipay_hk/actions/interface.ts": [
-		758,
+		760,
 		9,
-		502
+		503
 	],
 	"./alipay_hk/api": [
 		475,
@@ -496,28 +496,28 @@ var map = {
 		215
 	],
 	"./alipay_hk/handlers/adyen": [
-		759,
+		761,
 		9,
 		1,
 		2,
-		384
+		385
 	],
 	"./alipay_hk/handlers/adyen.ts": [
-		759,
+		761,
 		9,
 		1,
 		2,
-		384
+		385
 	],
 	"./alipay_hk/handlers/checkout_com": [
-		760,
+		762,
 		9,
-		448
+		449
 	],
 	"./alipay_hk/handlers/checkout_com.ts": [
-		760,
+		762,
 		9,
-		448
+		449
 	],
 	"./alipay_hk/handlers/index": [
 		360,
@@ -550,14 +550,14 @@ var map = {
 		140
 	],
 	"./alipay_hk/loader/interface": [
-		761,
+		763,
 		9,
-		503
+		504
 	],
 	"./alipay_hk/loader/interface.ts": [
-		761,
+		763,
 		9,
-		503
+		504
 	],
 	"./alipay_hk/types": [
 		622,
@@ -600,14 +600,14 @@ var map = {
 		141
 	],
 	"./amazon_payments/actions/interface": [
-		762,
+		764,
 		9,
-		504
+		505
 	],
 	"./amazon_payments/actions/interface.ts": [
-		762,
+		764,
 		9,
-		504
+		505
 	],
 	"./amazon_payments/api": [
 		422,
@@ -640,14 +640,14 @@ var map = {
 		218
 	],
 	"./amazon_payments/handlers/amazon_payments": [
-		763,
+		765,
 		9,
-		421
+		422
 	],
 	"./amazon_payments/handlers/amazon_payments.ts": [
-		763,
+		765,
 		9,
-		421
+		422
 	],
 	"./amazon_payments/handlers/index": [
 		362,
@@ -662,22 +662,22 @@ var map = {
 	"./amazon_payments/handlers/redirect": [
 		260,
 		9,
-		444
+		445
 	],
 	"./amazon_payments/handlers/redirect.ts": [
 		260,
 		9,
-		444
+		445
 	],
 	"./amazon_payments/handlers/stripe": [
-		764,
+		766,
 		9,
-		354
+		356
 	],
 	"./amazon_payments/handlers/stripe.ts": [
-		764,
+		766,
 		9,
-		354
+		356
 	],
 	"./amazon_payments/loader": [
 		523,
@@ -700,14 +700,14 @@ var map = {
 		142
 	],
 	"./amazon_payments/loader/interface": [
-		765,
+		767,
 		9,
-		505
+		506
 	],
 	"./amazon_payments/loader/interface.ts": [
-		765,
+		767,
 		9,
-		505
+		506
 	],
 	"./amazon_payments/types": [
 		623,
@@ -750,14 +750,14 @@ var map = {
 		143
 	],
 	"./apple_pay/actions/interface": [
-		766,
+		768,
 		9,
-		506
+		507
 	],
 	"./apple_pay/actions/interface.ts": [
-		766,
+		768,
 		9,
-		506
+		507
 	],
 	"./apple_pay/api": [
 		421,
@@ -796,7 +796,7 @@ var map = {
 		70,
 		2,
 		6,
-		449
+		450
 	],
 	"./apple_pay/handlers/adyen.ts": [
 		624,
@@ -805,37 +805,37 @@ var map = {
 		70,
 		2,
 		6,
-		449
+		450
 	],
 	"./apple_pay/handlers/braintree": [
-		767,
+		769,
 		9,
 		6,
-		364
+		365
 	],
 	"./apple_pay/handlers/braintree.ts": [
-		767,
+		769,
 		9,
 		6,
-		364
+		365
 	],
 	"./apple_pay/handlers/chargebee_payments": [
-		768,
+		770,
 		9,
 		1,
 		70,
 		2,
 		6,
-		425
+		426
 	],
 	"./apple_pay/handlers/chargebee_payments.ts": [
-		768,
+		770,
 		9,
 		1,
 		70,
 		2,
 		6,
-		425
+		426
 	],
 	"./apple_pay/handlers/common": [
 		412,
@@ -850,16 +850,16 @@ var map = {
 		350
 	],
 	"./apple_pay/handlers/deutsche_bank": [
-		769,
+		771,
 		9,
 		6,
-		368
+		369
 	],
 	"./apple_pay/handlers/deutsche_bank.ts": [
-		769,
+		771,
 		9,
 		6,
-		368
+		369
 	],
 	"./apple_pay/handlers/index": [
 		346,
@@ -872,52 +872,52 @@ var map = {
 		6
 	],
 	"./apple_pay/handlers/mollie": [
-		770,
+		772,
 		9,
 		6,
-		365
+		366
 	],
 	"./apple_pay/handlers/mollie.ts": [
-		770,
+		772,
 		9,
 		6,
-		365
+		366
 	],
 	"./apple_pay/handlers/moyasar": [
-		771,
+		773,
 		9,
 		6,
-		366
+		367
 	],
 	"./apple_pay/handlers/moyasar.ts": [
-		771,
+		773,
 		9,
 		6,
-		366
+		367
 	],
 	"./apple_pay/handlers/nuvei": [
-		772,
+		774,
 		9,
 		6,
-		367
+		368
 	],
 	"./apple_pay/handlers/nuvei.ts": [
-		772,
+		774,
 		9,
 		6,
-		367
+		368
 	],
 	"./apple_pay/handlers/stripe": [
-		773,
+		775,
 		9,
 		6,
-		356
+		358
 	],
 	"./apple_pay/handlers/stripe.ts": [
-		773,
+		775,
 		9,
 		6,
-		356
+		358
 	],
 	"./apple_pay/loader": [
 		517,
@@ -944,14 +944,14 @@ var map = {
 		221
 	],
 	"./apple_pay/loader/interface": [
-		774,
+		776,
 		9,
-		507
+		508
 	],
 	"./apple_pay/loader/interface.ts": [
-		774,
+		776,
 		9,
-		507
+		508
 	],
 	"./apple_pay/types": [
 		409,
@@ -976,12 +976,12 @@ var map = {
 	"./apple_pay/utils": [
 		338,
 		9,
-		508
+		509
 	],
 	"./apple_pay/utils.ts": [
 		338,
 		9,
-		508
+		509
 	],
 	"./bancontact/actions": [
 		575,
@@ -1004,14 +1004,14 @@ var map = {
 		21
 	],
 	"./bancontact/actions/interface": [
-		775,
+		777,
 		9,
-		509
+		510
 	],
 	"./bancontact/actions/interface.ts": [
-		775,
+		777,
 		9,
-		509
+		510
 	],
 	"./bancontact/api": [
 		455,
@@ -1044,24 +1044,24 @@ var map = {
 		224
 	],
 	"./bancontact/handlers/adyen": [
-		776,
+		778,
 		9,
-		450
+		451
 	],
 	"./bancontact/handlers/adyen.ts": [
-		776,
+		778,
 		9,
-		450
+		451
 	],
 	"./bancontact/handlers/checkout_com": [
-		777,
+		779,
 		9,
-		451
+		452
 	],
 	"./bancontact/handlers/checkout_com.ts": [
-		777,
+		779,
 		9,
-		451
+		452
 	],
 	"./bancontact/handlers/index": [
 		344,
@@ -1074,24 +1074,24 @@ var map = {
 		224
 	],
 	"./bancontact/handlers/mollie": [
-		778,
+		780,
 		9,
-		373
+		374
 	],
 	"./bancontact/handlers/mollie.ts": [
-		778,
+		780,
 		9,
-		373
+		374
 	],
 	"./bancontact/handlers/stripe": [
-		779,
+		781,
 		9,
-		452
+		453
 	],
 	"./bancontact/handlers/stripe.ts": [
-		779,
+		781,
 		9,
-		452
+		453
 	],
 	"./bancontact/loader": [
 		511,
@@ -1114,14 +1114,14 @@ var map = {
 		144
 	],
 	"./bancontact/loader/interface": [
-		780,
+		782,
 		9,
-		510
+		511
 	],
 	"./bancontact/loader/interface.ts": [
-		780,
+		782,
 		9,
-		510
+		511
 	],
 	"./bancontact/types": [
 		625,
@@ -1168,16 +1168,16 @@ var map = {
 		91
 	],
 	"./bizum/handlers/stripe": [
-		781,
+		783,
 		9,
 		5,
-		374
+		375
 	],
 	"./bizum/handlers/stripe.ts": [
-		781,
+		783,
 		9,
 		5,
-		374
+		375
 	],
 	"./bizum/loader": [
 		550,
@@ -1204,14 +1204,14 @@ var map = {
 		84
 	],
 	"./bizum/loader/interface": [
-		782,
+		784,
 		9,
-		511
+		512
 	],
 	"./bizum/loader/interface.ts": [
-		782,
+		784,
 		9,
-		511
+		512
 	],
 	"./bizum/types": [
 		626,
@@ -1254,14 +1254,14 @@ var map = {
 		227
 	],
 	"./boleto/actions/interface": [
-		783,
+		785,
 		9,
-		512
+		513
 	],
 	"./boleto/actions/interface.ts": [
-		783,
+		785,
 		9,
-		512
+		513
 	],
 	"./boleto/handlers": [
 		388,
@@ -1284,14 +1284,14 @@ var map = {
 		133
 	],
 	"./boleto/handlers/stripe": [
-		784,
+		786,
 		9,
-		417
+		418
 	],
 	"./boleto/handlers/stripe.ts": [
-		784,
+		786,
 		9,
-		417
+		418
 	],
 	"./boleto/loader": [
 		534,
@@ -1314,14 +1314,14 @@ var map = {
 		108
 	],
 	"./boleto/loader/interface": [
-		785,
+		787,
 		9,
-		513
+		514
 	],
 	"./boleto/loader/interface.ts": [
-		785,
+		787,
 		9,
-		513
+		514
 	],
 	"./boleto/types": [
 		628,
@@ -1364,14 +1364,14 @@ var map = {
 		145
 	],
 	"./cash_app_pay/actions/interface": [
-		786,
+		788,
 		9,
-		514
+		515
 	],
 	"./cash_app_pay/actions/interface.ts": [
-		786,
+		788,
 		9,
-		514
+		515
 	],
 	"./cash_app_pay/api": [
 		476,
@@ -1404,18 +1404,18 @@ var map = {
 		53
 	],
 	"./cash_app_pay/handlers/adyen": [
-		787,
+		789,
 		9,
 		1,
 		2,
-		385
+		386
 	],
 	"./cash_app_pay/handlers/adyen.ts": [
-		787,
+		789,
 		9,
 		1,
 		2,
-		385
+		386
 	],
 	"./cash_app_pay/handlers/index": [
 		401,
@@ -1428,14 +1428,14 @@ var map = {
 		53
 	],
 	"./cash_app_pay/handlers/stripe": [
-		788,
+		790,
 		9,
-		352
+		354
 	],
 	"./cash_app_pay/handlers/stripe.ts": [
-		788,
+		790,
 		9,
-		352
+		354
 	],
 	"./cash_app_pay/loader": [
 		571,
@@ -1458,14 +1458,14 @@ var map = {
 		14
 	],
 	"./cash_app_pay/loader/interface": [
-		789,
+		791,
 		9,
-		515
+		516
 	],
 	"./cash_app_pay/loader/interface.ts": [
-		789,
+		791,
 		9,
-		515
+		516
 	],
 	"./cash_app_pay/types": [
 		630,
@@ -1508,14 +1508,14 @@ var map = {
 		146
 	],
 	"./dana/actions/interface": [
-		790,
+		792,
 		9,
-		516
+		517
 	],
 	"./dana/actions/interface.ts": [
-		790,
+		792,
 		9,
-		516
+		517
 	],
 	"./dana/api": [
 		477,
@@ -1548,28 +1548,28 @@ var map = {
 		232
 	],
 	"./dana/handlers/adyen": [
-		791,
+		793,
 		9,
 		1,
 		2,
-		386
+		387
 	],
 	"./dana/handlers/adyen.ts": [
-		791,
+		793,
 		9,
 		1,
 		2,
-		386
+		387
 	],
 	"./dana/handlers/checkout_com": [
-		792,
+		794,
 		9,
-		453
+		454
 	],
 	"./dana/handlers/checkout_com.ts": [
-		792,
+		794,
 		9,
-		453
+		454
 	],
 	"./dana/handlers/index": [
 		369,
@@ -1602,14 +1602,14 @@ var map = {
 		147
 	],
 	"./dana/loader/interface": [
-		793,
+		795,
 		9,
-		517
+		518
 	],
 	"./dana/loader/interface.ts": [
-		793,
+		795,
 		9,
-		517
+		518
 	],
 	"./dana/types": [
 		632,
@@ -1652,14 +1652,14 @@ var map = {
 		148
 	],
 	"./direct_debit/actions/interface": [
-		794,
+		796,
 		9,
-		518
+		519
 	],
 	"./direct_debit/actions/interface.ts": [
-		794,
+		796,
 		9,
-		518
+		519
 	],
 	"./direct_debit/api": [
 		420,
@@ -2134,12 +2134,12 @@ var map = {
 	"./direct_debit/helper/direct-debit-data-helper": [
 		332,
 		9,
-		519
+		520
 	],
 	"./direct_debit/helper/direct-debit-data-helper.ts": [
 		332,
 		9,
-		519
+		520
 	],
 	"./direct_debit/helper/direct-debit-data-manager": [
 		330,
@@ -2154,232 +2154,232 @@ var map = {
 	"./direct_debit/helper/direct-debit-data-manager/abstract": [
 		321,
 		9,
-		520
+		521
 	],
 	"./direct_debit/helper/direct-debit-data-manager/abstract.ts": [
 		321,
 		9,
-		520
+		521
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/adyen/adyen-bacs": [
 		608,
 		9,
-		426
+		427
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/adyen/adyen-bacs.ts": [
 		608,
 		9,
-		426
+		427
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/bluesnap/bluesnap-ach": [
 		603,
 		9,
-		413
+		414
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/bluesnap/bluesnap-ach.ts": [
 		603,
 		9,
-		413
+		414
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/bluesnap/bluesnap-sepa": [
 		601,
 		9,
-		454
+		455
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/bluesnap/bluesnap-sepa.ts": [
 		601,
 		9,
-		454
+		455
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/braintree/braintree-ach": [
 		604,
 		9,
-		427
+		428
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/braintree/braintree-ach.ts": [
 		604,
 		9,
-		427
+		428
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/chargebee_payments/chargbee_payments_sepa": [
 		610,
 		9,
-		455
+		456
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/chargebee_payments/chargbee_payments_sepa.ts": [
 		610,
 		9,
-		455
+		456
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/chargebee_payments/chargebee_payments_bacs": [
 		609,
 		9,
-		428
+		429
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/chargebee_payments/chargebee_payments_bacs.ts": [
 		609,
 		9,
-		428
+		429
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/checkout_com/checkout_com-sepa": [
 		602,
 		9,
-		456
+		457
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/checkout_com/checkout_com-sepa.ts": [
 		602,
 		9,
-		456
+		457
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/deutsche_bank/deutsche_bank-sepa": [
 		613,
 		9,
-		457
+		458
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/deutsche_bank/deutsche_bank-sepa.ts": [
 		613,
 		9,
-		457
+		458
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/ezidebit/ezidebit-becs": [
 		611,
 		9,
-		430
+		431
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/ezidebit/ezidebit-becs-nz": [
 		612,
 		9,
-		429
+		430
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/ezidebit/ezidebit-becs-nz.ts": [
 		612,
 		9,
-		429
+		430
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/ezidebit/ezidebit-becs.ts": [
 		611,
 		9,
-		430
+		431
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-ach": [
 		599,
 		9,
-		431
+		432
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-ach.ts": [
 		599,
 		9,
-		431
+		432
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-autogiro": [
 		600,
 		9,
-		432
+		433
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-autogiro.ts": [
 		600,
 		9,
-		432
+		433
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-bacs": [
 		595,
 		9,
-		433
+		434
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-bacs.ts": [
 		595,
 		9,
-		433
+		434
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-becs": [
 		596,
 		9,
-		435
+		436
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-becs-nz": [
 		597,
 		9,
-		434
+		435
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-becs-nz.ts": [
 		597,
 		9,
-		434
+		435
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-becs.ts": [
 		596,
 		9,
-		435
+		436
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-pad": [
 		598,
 		9,
-		436
+		437
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-pad.ts": [
 		598,
 		9,
-		436
+		437
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-sepa": [
 		594,
 		9,
-		437
+		438
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/gocardless/gocardless-sepa.ts": [
 		594,
 		9,
-		437
+		438
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/mollie/mollie-bacs": [
 		614,
 		9,
-		458
+		459
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/mollie/mollie-bacs.ts": [
 		614,
 		9,
-		458
+		459
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-bacs": [
 		605,
 		9,
-		414
+		415
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-bacs.ts": [
 		605,
 		9,
-		414
+		415
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-becs": [
 		606,
 		9,
-		415
+		416
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-becs-nz": [
 		607,
 		9,
-		438
+		439
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-becs-nz.ts": [
 		607,
 		9,
-		438
+		439
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-becs.ts": [
 		606,
 		9,
-		415
+		416
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-common": [
 		411,
 		9,
-		521
+		522
 	],
 	"./direct_debit/helper/direct-debit-data-manager/gateway/stripe/stripe-common.ts": [
 		411,
 		9,
-		521
+		522
 	],
 	"./direct_debit/helper/direct-debit-data-manager/index": [
 		330,
@@ -2394,22 +2394,22 @@ var map = {
 	"./direct_debit/helper/financial-connections": [
 		663,
 		9,
-		382
+		383
 	],
 	"./direct_debit/helper/financial-connections.ts": [
 		663,
 		9,
-		382
+		383
 	],
 	"./direct_debit/helper/plaid-helper": [
 		479,
 		9,
-		445
+		446
 	],
 	"./direct_debit/helper/plaid-helper.ts": [
 		479,
 		9,
-		445
+		446
 	],
 	"./direct_debit/loader": [
 		530,
@@ -2432,14 +2432,14 @@ var map = {
 		151
 	],
 	"./direct_debit/loader/interface": [
-		795,
+		797,
 		9,
-		522
+		523
 	],
 	"./direct_debit/loader/interface.ts": [
-		795,
+		797,
 		9,
-		522
+		523
 	],
 	"./direct_debit/types": [
 		357,
@@ -2482,14 +2482,14 @@ var map = {
 		22
 	],
 	"./dotpay/actions/interface": [
-		796,
+		798,
 		9,
-		523
+		524
 	],
 	"./dotpay/actions/interface.ts": [
-		796,
+		798,
 		9,
-		523
+		524
 	],
 	"./dotpay/api": [
 		458,
@@ -2524,12 +2524,12 @@ var map = {
 	"./dotpay/handlers/abstract": [
 		379,
 		9,
-		442
+		443
 	],
 	"./dotpay/handlers/abstract.ts": [
 		379,
 		9,
-		442
+		443
 	],
 	"./dotpay/handlers/adyen": [
 		378,
@@ -2582,14 +2582,14 @@ var map = {
 		63
 	],
 	"./dotpay/loader/interface": [
-		797,
+		799,
 		9,
-		524
+		525
 	],
 	"./dotpay/loader/interface.ts": [
-		797,
+		799,
 		9,
-		524
+		525
 	],
 	"./electronic_payment_standard/actions": [
 		589,
@@ -2612,14 +2612,14 @@ var map = {
 		23
 	],
 	"./electronic_payment_standard/actions/interface": [
-		798,
+		800,
 		9,
-		525
+		526
 	],
 	"./electronic_payment_standard/actions/interface.ts": [
-		798,
+		800,
 		9,
-		525
+		526
 	],
 	"./electronic_payment_standard/api": [
 		469,
@@ -2652,28 +2652,28 @@ var map = {
 		238
 	],
 	"./electronic_payment_standard/handlers/adyen": [
-		799,
+		801,
 		9,
 		1,
 		2,
-		387
+		388
 	],
 	"./electronic_payment_standard/handlers/adyen.ts": [
-		799,
+		801,
 		9,
 		1,
 		2,
-		387
+		388
 	],
 	"./electronic_payment_standard/handlers/checkout_com": [
-		800,
+		802,
 		9,
-		459
+		460
 	],
 	"./electronic_payment_standard/handlers/checkout_com.ts": [
-		800,
+		802,
 		9,
-		459
+		460
 	],
 	"./electronic_payment_standard/handlers/index": [
 		353,
@@ -2686,14 +2686,14 @@ var map = {
 		238
 	],
 	"./electronic_payment_standard/handlers/mollie": [
-		801,
+		803,
 		9,
-		460
+		461
 	],
 	"./electronic_payment_standard/handlers/mollie.ts": [
-		801,
+		803,
 		9,
-		460
+		461
 	],
 	"./electronic_payment_standard/loader": [
 		545,
@@ -2716,14 +2716,14 @@ var map = {
 		152
 	],
 	"./electronic_payment_standard/loader/interface": [
-		802,
+		804,
 		9,
-		526
+		527
 	],
 	"./electronic_payment_standard/loader/interface.ts": [
-		802,
+		804,
 		9,
-		526
+		527
 	],
 	"./electronic_payment_standard/types": [
 		664,
@@ -2746,9 +2746,9 @@ var map = {
 		239
 	],
 	"./faster_payments/__tests__/__snapshots__/handler-gocardless.test.ts.snap": [
-		1007,
+		1008,
 		7,
-		701
+		702
 	],
 	"./faster_payments/actions": [
 		582,
@@ -2771,14 +2771,14 @@ var map = {
 		24
 	],
 	"./faster_payments/actions/interface": [
-		803,
+		805,
 		9,
-		527
+		528
 	],
 	"./faster_payments/actions/interface.ts": [
-		803,
+		805,
 		9,
-		527
+		528
 	],
 	"./faster_payments/api": [
 		462,
@@ -2811,14 +2811,14 @@ var map = {
 		68
 	],
 	"./faster_payments/handlers/gocardless": [
-		804,
+		806,
 		9,
-		360
+		362
 	],
 	"./faster_payments/handlers/gocardless.ts": [
-		804,
+		806,
 		9,
-		360
+		362
 	],
 	"./faster_payments/handlers/index": [
 		386,
@@ -2851,14 +2851,14 @@ var map = {
 		56
 	],
 	"./faster_payments/loader/interface": [
-		805,
+		807,
 		9,
-		528
+		529
 	],
 	"./faster_payments/loader/interface.ts": [
-		805,
+		807,
 		9,
-		528
+		529
 	],
 	"./faster_payments/types": [
 		665,
@@ -2901,14 +2901,14 @@ var map = {
 		153
 	],
 	"./gcash/actions/interface": [
-		806,
+		808,
 		9,
-		529
+		530
 	],
 	"./gcash/actions/interface.ts": [
-		806,
+		808,
 		9,
-		529
+		530
 	],
 	"./gcash/api": [
 		480,
@@ -2941,38 +2941,38 @@ var map = {
 		243
 	],
 	"./gcash/handlers/adyen": [
-		807,
+		809,
 		9,
 		1,
 		2,
-		388
+		389
 	],
 	"./gcash/handlers/adyen.ts": [
-		807,
+		809,
 		9,
 		1,
 		2,
-		388
+		389
 	],
 	"./gcash/handlers/checkout_com": [
-		808,
+		810,
 		9,
-		461
+		462
 	],
 	"./gcash/handlers/checkout_com.ts": [
-		808,
+		810,
 		9,
-		461
+		462
 	],
 	"./gcash/handlers/dlocal": [
-		809,
+		811,
 		9,
-		462
+		463
 	],
 	"./gcash/handlers/dlocal.ts": [
-		809,
+		811,
 		9,
-		462
+		463
 	],
 	"./gcash/handlers/index": [
 		351,
@@ -3005,14 +3005,14 @@ var map = {
 		154
 	],
 	"./gcash/loader/interface": [
-		810,
+		812,
 		9,
-		530
+		531
 	],
 	"./gcash/loader/interface.ts": [
-		810,
+		812,
 		9,
-		530
+		531
 	],
 	"./gcash/types": [
 		667,
@@ -3055,14 +3055,14 @@ var map = {
 		25
 	],
 	"./giropay/actions/interface": [
-		811,
+		813,
 		9,
-		531
+		532
 	],
 	"./giropay/actions/interface.ts": [
-		811,
+		813,
 		9,
-		531
+		532
 	],
 	"./giropay/api": [
 		457,
@@ -3101,12 +3101,12 @@ var map = {
 	"./giropay/handlers/abstract": [
 		377,
 		9,
-		443
+		444
 	],
 	"./giropay/handlers/abstract.ts": [
 		377,
 		9,
-		443
+		444
 	],
 	"./giropay/handlers/adyen": [
 		376,
@@ -3179,14 +3179,14 @@ var map = {
 		55
 	],
 	"./giropay/loader/interface": [
-		812,
+		814,
 		9,
-		532
+		533
 	],
 	"./giropay/loader/interface.ts": [
-		812,
+		814,
 		9,
-		532
+		533
 	],
 	"./go_pay/actions": [
 		668,
@@ -3209,14 +3209,14 @@ var map = {
 		155
 	],
 	"./go_pay/actions/interface": [
-		813,
+		815,
 		9,
-		533
+		534
 	],
 	"./go_pay/actions/interface.ts": [
-		813,
+		815,
 		9,
-		533
+		534
 	],
 	"./go_pay/api": [
 		481,
@@ -3249,18 +3249,18 @@ var map = {
 		247
 	],
 	"./go_pay/handlers/adyen": [
-		814,
+		816,
 		9,
 		1,
 		2,
-		389
+		390
 	],
 	"./go_pay/handlers/adyen.ts": [
-		814,
+		816,
 		9,
 		1,
 		2,
-		389
+		390
 	],
 	"./go_pay/handlers/index": [
 		393,
@@ -3293,14 +3293,14 @@ var map = {
 		156
 	],
 	"./go_pay/loader/interface": [
-		815,
+		817,
 		9,
-		534
+		535
 	],
 	"./go_pay/loader/interface.ts": [
-		815,
+		817,
 		9,
-		534
+		535
 	],
 	"./google_pay/actions": [
 		576,
@@ -3323,14 +3323,14 @@ var map = {
 		26
 	],
 	"./google_pay/actions/interface": [
-		816,
+		818,
 		9,
-		535
+		536
 	],
 	"./google_pay/actions/interface.ts": [
-		816,
+		818,
 		9,
-		535
+		536
 	],
 	"./google_pay/api": [
 		456,
@@ -3381,14 +3381,14 @@ var map = {
 		15
 	],
 	"./google_pay/loader/interface": [
-		817,
+		819,
 		9,
-		536
+		537
 	],
 	"./google_pay/loader/interface.ts": [
-		817,
+		819,
 		9,
-		536
+		537
 	],
 	"./google_pay/types": [
 		669,
@@ -3431,14 +3431,14 @@ var map = {
 		157
 	],
 	"./grab_pay/actions/interface": [
-		818,
+		820,
 		9,
-		537
+		538
 	],
 	"./grab_pay/actions/interface.ts": [
-		818,
+		820,
 		9,
-		537
+		538
 	],
 	"./grab_pay/api": [
 		482,
@@ -3471,18 +3471,18 @@ var map = {
 		251
 	],
 	"./grab_pay/handlers/adyen": [
-		819,
+		821,
 		9,
 		1,
 		2,
-		390
+		391
 	],
 	"./grab_pay/handlers/adyen.ts": [
-		819,
+		821,
 		9,
 		1,
 		2,
-		390
+		391
 	],
 	"./grab_pay/handlers/index": [
 		394,
@@ -3515,14 +3515,14 @@ var map = {
 		158
 	],
 	"./grab_pay/loader/interface": [
-		820,
+		822,
 		9,
-		538
+		539
 	],
 	"./grab_pay/loader/interface.ts": [
-		820,
+		822,
 		9,
-		538
+		539
 	],
 	"./iDeal/actions": [
 		572,
@@ -3545,14 +3545,14 @@ var map = {
 		27
 	],
 	"./iDeal/actions/interface": [
-		821,
+		823,
 		9,
-		539
+		540
 	],
 	"./iDeal/actions/interface.ts": [
-		821,
+		823,
 		9,
-		539
+		540
 	],
 	"./iDeal/api": [
 		452,
@@ -3595,14 +3595,14 @@ var map = {
 		19
 	],
 	"./iDeal/loader/interface": [
-		822,
+		824,
 		9,
-		540
+		541
 	],
 	"./iDeal/loader/interface.ts": [
-		822,
+		824,
 		9,
-		540
+		541
 	],
 	"./iDeal/types": [
 		671,
@@ -3645,14 +3645,14 @@ var map = {
 		159
 	],
 	"./kakao_pay/actions/interface": [
-		823,
+		825,
 		9,
-		541
+		542
 	],
 	"./kakao_pay/actions/interface.ts": [
-		823,
+		825,
 		9,
-		541
+		542
 	],
 	"./kakao_pay/api": [
 		483,
@@ -3685,28 +3685,28 @@ var map = {
 		255
 	],
 	"./kakao_pay/handlers/adyen": [
-		824,
+		826,
 		9,
 		1,
 		2,
-		391
+		392
 	],
 	"./kakao_pay/handlers/adyen.ts": [
-		824,
+		826,
 		9,
 		1,
 		2,
-		391
+		392
 	],
 	"./kakao_pay/handlers/checkout_com": [
-		825,
+		827,
 		9,
-		463
+		464
 	],
 	"./kakao_pay/handlers/checkout_com.ts": [
-		825,
+		827,
 		9,
-		463
+		464
 	],
 	"./kakao_pay/handlers/index": [
 		354,
@@ -3719,14 +3719,14 @@ var map = {
 		255
 	],
 	"./kakao_pay/handlers/stripe": [
-		826,
+		828,
 		9,
-		464
+		465
 	],
 	"./kakao_pay/handlers/stripe.ts": [
-		826,
+		828,
 		9,
-		464
+		465
 	],
 	"./kakao_pay/loader": [
 		546,
@@ -3749,14 +3749,14 @@ var map = {
 		160
 	],
 	"./kakao_pay/loader/interface": [
-		827,
+		829,
 		9,
-		542
+		543
 	],
 	"./kakao_pay/loader/interface.ts": [
-		827,
+		829,
 		9,
-		542
+		543
 	],
 	"./kakao_pay/types": [
 		673,
@@ -3799,14 +3799,14 @@ var map = {
 		28
 	],
 	"./kbc_payment_button/actions/interface": [
-		828,
+		830,
 		9,
-		543
+		544
 	],
 	"./kbc_payment_button/actions/interface.ts": [
-		828,
+		830,
 		9,
-		543
+		544
 	],
 	"./kbc_payment_button/api": [
 		470,
@@ -3849,14 +3849,14 @@ var map = {
 		258
 	],
 	"./kbc_payment_button/handlers/mollie": [
-		829,
+		831,
 		9,
-		465
+		466
 	],
 	"./kbc_payment_button/handlers/mollie.ts": [
-		829,
+		831,
 		9,
-		465
+		466
 	],
 	"./kbc_payment_button/loader": [
 		544,
@@ -3879,14 +3879,14 @@ var map = {
 		161
 	],
 	"./kbc_payment_button/loader/interface": [
-		830,
+		832,
 		9,
-		544
+		545
 	],
 	"./kbc_payment_button/loader/interface.ts": [
-		830,
+		832,
 		9,
-		544
+		545
 	],
 	"./kbc_payment_button/types": [
 		674,
@@ -3929,14 +3929,14 @@ var map = {
 		162
 	],
 	"./klarna/actions/interface": [
-		831,
+		833,
 		9,
-		545
+		546
 	],
 	"./klarna/actions/interface.ts": [
-		831,
+		833,
 		9,
-		545
+		546
 	],
 	"./klarna/api": [
 		484,
@@ -3969,14 +3969,14 @@ var map = {
 		92
 	],
 	"./klarna/handlers/adyen": [
-		832,
+		834,
 		9,
-		375
+		376
 	],
 	"./klarna/handlers/adyen.ts": [
-		832,
+		834,
 		9,
-		375
+		376
 	],
 	"./klarna/handlers/index": [
 		365,
@@ -3989,14 +3989,14 @@ var map = {
 		92
 	],
 	"./klarna/handlers/stripe": [
-		833,
+		835,
 		9,
-		362
+		364
 	],
 	"./klarna/handlers/stripe.ts": [
-		833,
+		835,
 		9,
-		362
+		364
 	],
 	"./klarna/loader": [
 		536,
@@ -4019,14 +4019,14 @@ var map = {
 		85
 	],
 	"./klarna/loader/interface": [
-		834,
+		836,
 		9,
-		546
+		547
 	],
 	"./klarna/loader/interface.ts": [
-		834,
+		836,
 		9,
-		546
+		547
 	],
 	"./klarna/types": [
 		676,
@@ -4069,14 +4069,14 @@ var map = {
 		29
 	],
 	"./klarna_pay_now/actions/interface": [
-		835,
+		837,
 		9,
-		547
+		548
 	],
 	"./klarna_pay_now/actions/interface.ts": [
-		835,
+		837,
 		9,
-		547
+		548
 	],
 	"./klarna_pay_now/api": [
 		465,
@@ -4109,14 +4109,14 @@ var map = {
 		263
 	],
 	"./klarna_pay_now/handlers/adyen": [
-		836,
+		838,
 		9,
-		466
+		467
 	],
 	"./klarna_pay_now/handlers/adyen.ts": [
-		836,
+		838,
 		9,
-		466
+		467
 	],
 	"./klarna_pay_now/handlers/index": [
 		389,
@@ -4149,14 +4149,14 @@ var map = {
 		163
 	],
 	"./klarna_pay_now/loader/interface": [
-		837,
+		839,
 		9,
-		548
+		549
 	],
 	"./klarna_pay_now/loader/interface.ts": [
-		837,
+		839,
 		9,
-		548
+		549
 	],
 	"./klarna_pay_now/types": [
 		677,
@@ -4199,14 +4199,14 @@ var map = {
 		164
 	],
 	"./mercado_pago/actions/interface": [
-		838,
+		840,
 		9,
-		549
+		550
 	],
 	"./mercado_pago/actions/interface.ts": [
-		838,
+		840,
 		9,
-		549
+		550
 	],
 	"./mercado_pago/api": [
 		485,
@@ -4239,14 +4239,14 @@ var map = {
 		266
 	],
 	"./mercado_pago/handlers/dlocal": [
-		839,
+		841,
 		9,
-		467
+		468
 	],
 	"./mercado_pago/handlers/dlocal.ts": [
-		839,
+		841,
 		9,
-		467
+		468
 	],
 	"./mercado_pago/handlers/index": [
 		383,
@@ -4279,14 +4279,14 @@ var map = {
 		165
 	],
 	"./mercado_pago/loader/interface": [
-		840,
+		842,
 		9,
-		550
+		551
 	],
 	"./mercado_pago/loader/interface.ts": [
-		840,
+		842,
 		9,
-		550
+		551
 	],
 	"./mercado_pago/types": [
 		679,
@@ -4329,14 +4329,14 @@ var map = {
 		166
 	],
 	"./momo/actions/interface": [
-		841,
+		843,
 		9,
-		551
+		552
 	],
 	"./momo/actions/interface.ts": [
-		841,
+		843,
 		9,
-		551
+		552
 	],
 	"./momo/api": [
 		486,
@@ -4369,28 +4369,28 @@ var map = {
 		269
 	],
 	"./momo/handlers/adyen": [
-		842,
+		844,
 		9,
 		1,
 		2,
-		392
+		393
 	],
 	"./momo/handlers/adyen.ts": [
-		842,
+		844,
 		9,
 		1,
 		2,
-		392
+		393
 	],
 	"./momo/handlers/dlocal": [
-		843,
+		845,
 		9,
-		468
+		469
 	],
 	"./momo/handlers/dlocal.ts": [
-		843,
+		845,
 		9,
-		468
+		469
 	],
 	"./momo/handlers/index": [
 		361,
@@ -4423,14 +4423,14 @@ var map = {
 		167
 	],
 	"./momo/loader/interface": [
-		844,
+		846,
 		9,
-		552
+		553
 	],
 	"./momo/loader/interface.ts": [
-		844,
+		846,
 		9,
-		552
+		553
 	],
 	"./momo/types": [
 		681,
@@ -4473,14 +4473,14 @@ var map = {
 		168
 	],
 	"./naver_pay/actions/interface": [
-		845,
+		847,
 		9,
-		553
+		554
 	],
 	"./naver_pay/actions/interface.ts": [
-		845,
+		847,
 		9,
-		553
+		554
 	],
 	"./naver_pay/api": [
 		487,
@@ -4513,18 +4513,18 @@ var map = {
 		272
 	],
 	"./naver_pay/handlers/adyen": [
-		846,
+		848,
 		9,
 		1,
 		2,
-		393
+		394
 	],
 	"./naver_pay/handlers/adyen.ts": [
-		846,
+		848,
 		9,
 		1,
 		2,
-		393
+		394
 	],
 	"./naver_pay/handlers/index": [
 		367,
@@ -4537,14 +4537,14 @@ var map = {
 		272
 	],
 	"./naver_pay/handlers/stripe": [
-		847,
+		849,
 		9,
-		469
+		470
 	],
 	"./naver_pay/handlers/stripe.ts": [
-		847,
+		849,
 		9,
-		469
+		470
 	],
 	"./naver_pay/loader": [
 		547,
@@ -4567,14 +4567,14 @@ var map = {
 		169
 	],
 	"./naver_pay/loader/interface": [
-		848,
+		850,
 		9,
-		554
+		555
 	],
 	"./naver_pay/loader/interface.ts": [
-		848,
+		850,
 		9,
-		554
+		555
 	],
 	"./naver_pay/types": [
 		683,
@@ -4617,14 +4617,14 @@ var map = {
 		170
 	],
 	"./nequi/actions/interface": [
-		849,
+		851,
 		9,
-		555
+		556
 	],
 	"./nequi/actions/interface.ts": [
-		849,
+		851,
 		9,
-		555
+		556
 	],
 	"./nequi/api": [
 		488,
@@ -4659,16 +4659,16 @@ var map = {
 		110
 	],
 	"./nequi/handlers/dlocal": [
-		850,
+		852,
 		9,
 		1,
-		411
+		412
 	],
 	"./nequi/handlers/dlocal.ts": [
-		850,
+		852,
 		9,
 		1,
-		411
+		412
 	],
 	"./nequi/handlers/index": [
 		418,
@@ -4707,14 +4707,14 @@ var map = {
 		16
 	],
 	"./nequi/loader/interface": [
-		851,
+		853,
 		9,
-		556
+		557
 	],
 	"./nequi/loader/interface.ts": [
-		851,
+		853,
 		9,
-		556
+		557
 	],
 	"./nequi/types": [
 		685,
@@ -4757,14 +4757,14 @@ var map = {
 		30
 	],
 	"./netbanking_emandates/actions/interface": [
-		852,
+		854,
 		9,
-		557
+		558
 	],
 	"./netbanking_emandates/actions/interface.ts": [
-		852,
+		854,
 		9,
-		557
+		558
 	],
 	"./netbanking_emandates/api": [
 		460,
@@ -4807,14 +4807,14 @@ var map = {
 		132
 	],
 	"./netbanking_emandates/handlers/razorpay": [
-		853,
+		855,
 		9,
-		381
+		382
 	],
 	"./netbanking_emandates/handlers/razorpay.ts": [
-		853,
+		855,
 		9,
-		381
+		382
 	],
 	"./netbanking_emandates/loader": [
 		516,
@@ -4837,14 +4837,14 @@ var map = {
 		105
 	],
 	"./netbanking_emandates/loader/interface": [
-		854,
+		856,
 		9,
-		558
+		559
 	],
 	"./netbanking_emandates/loader/interface.ts": [
-		854,
+		856,
 		9,
-		558
+		559
 	],
 	"./netbanking_emandates/types": [
 		686,
@@ -4887,14 +4887,14 @@ var map = {
 		171
 	],
 	"./nupay/actions/interface": [
-		855,
+		857,
 		9,
-		559
+		560
 	],
 	"./nupay/actions/interface.ts": [
-		855,
+		857,
 		9,
-		559
+		560
 	],
 	"./nupay/api": [
 		489,
@@ -4927,14 +4927,14 @@ var map = {
 		279
 	],
 	"./nupay/handlers/dlocal": [
-		856,
+		858,
 		9,
-		470
+		471
 	],
 	"./nupay/handlers/dlocal.ts": [
-		856,
+		858,
 		9,
-		470
+		471
 	],
 	"./nupay/handlers/index": [
 		384,
@@ -4967,14 +4967,14 @@ var map = {
 		172
 	],
 	"./nupay/loader/interface": [
-		857,
+		859,
 		9,
-		560
+		561
 	],
 	"./nupay/loader/interface.ts": [
-		857,
+		859,
 		9,
-		560
+		561
 	],
 	"./nupay/types": [
 		688,
@@ -5017,14 +5017,14 @@ var map = {
 		31
 	],
 	"./online_banking_poland/actions/interface": [
-		858,
+		860,
 		9,
-		561
+		562
 	],
 	"./online_banking_poland/actions/interface.ts": [
-		858,
+		860,
 		9,
-		561
+		562
 	],
 	"./online_banking_poland/api": [
 		466,
@@ -5057,14 +5057,14 @@ var map = {
 		282
 	],
 	"./online_banking_poland/handlers/adyen": [
-		859,
+		861,
 		9,
-		418
+		419
 	],
 	"./online_banking_poland/handlers/adyen.ts": [
-		859,
+		861,
 		9,
-		418
+		419
 	],
 	"./online_banking_poland/handlers/index": [
 		392,
@@ -5097,14 +5097,14 @@ var map = {
 		173
 	],
 	"./online_banking_poland/loader/interface": [
-		860,
+		862,
 		9,
-		562
+		563
 	],
 	"./online_banking_poland/loader/interface.ts": [
-		860,
+		862,
 		9,
-		562
+		563
 	],
 	"./online_banking_poland/types": [
 		689,
@@ -5147,14 +5147,14 @@ var map = {
 		174
 	],
 	"./ovo/actions/interface": [
-		861,
+		863,
 		9,
-		563
+		564
 	],
 	"./ovo/actions/interface.ts": [
-		861,
+		863,
 		9,
-		563
+		564
 	],
 	"./ovo/api": [
 		490,
@@ -5187,14 +5187,14 @@ var map = {
 		285
 	],
 	"./ovo/handlers/dlocal": [
-		862,
+		864,
 		9,
-		471
+		472
 	],
 	"./ovo/handlers/dlocal.ts": [
-		862,
+		864,
 		9,
-		471
+		472
 	],
 	"./ovo/handlers/index": [
 		382,
@@ -5227,14 +5227,14 @@ var map = {
 		175
 	],
 	"./ovo/loader/interface": [
-		863,
+		865,
 		9,
-		564
+		565
 	],
 	"./ovo/loader/interface.ts": [
-		863,
+		865,
 		9,
-		564
+		565
 	],
 	"./ovo/types": [
 		691,
@@ -5277,14 +5277,14 @@ var map = {
 		32
 	],
 	"./pay_by_bank/actions/interface": [
-		864,
+		866,
 		9,
-		565
+		566
 	],
 	"./pay_by_bank/actions/interface.ts": [
-		864,
+		866,
 		9,
-		565
+		566
 	],
 	"./pay_by_bank/api": [
 		467,
@@ -5327,26 +5327,26 @@ var map = {
 		288
 	],
 	"./pay_by_bank/handlers/mollie": [
-		865,
+		867,
 		9,
-		472
+		473
 	],
 	"./pay_by_bank/handlers/mollie.ts": [
-		865,
+		867,
 		9,
-		472
+		473
 	],
 	"./pay_by_bank/handlers/stripe": [
-		866,
+		868,
 		9,
 		5,
-		394
+		395
 	],
 	"./pay_by_bank/handlers/stripe.ts": [
-		866,
+		868,
 		9,
 		5,
-		394
+		395
 	],
 	"./pay_by_bank/loader": [
 		508,
@@ -5369,14 +5369,14 @@ var map = {
 		176
 	],
 	"./pay_by_bank/loader/interface": [
-		867,
+		869,
 		9,
-		566
+		567
 	],
 	"./pay_by_bank/loader/interface.ts": [
-		867,
+		869,
 		9,
-		566
+		567
 	],
 	"./pay_by_bank/types": [
 		692,
@@ -5419,14 +5419,14 @@ var map = {
 		177
 	],
 	"./pay_co/actions/interface": [
-		868,
+		870,
 		9,
-		567
+		568
 	],
 	"./pay_co/actions/interface.ts": [
-		868,
+		870,
 		9,
-		567
+		568
 	],
 	"./pay_co/api": [
 		491,
@@ -5459,18 +5459,18 @@ var map = {
 		291
 	],
 	"./pay_co/handlers/adyen": [
-		869,
+		871,
 		9,
 		1,
 		2,
-		395
+		396
 	],
 	"./pay_co/handlers/adyen.ts": [
-		869,
+		871,
 		9,
 		1,
 		2,
-		395
+		396
 	],
 	"./pay_co/handlers/index": [
 		406,
@@ -5503,19 +5503,19 @@ var map = {
 		178
 	],
 	"./pay_co/loader/interface": [
-		870,
+		872,
 		9,
-		568
+		569
 	],
 	"./pay_co/loader/interface.ts": [
-		870,
+		872,
 		9,
-		568
+		569
 	],
 	"./pay_to/__tests__/__snapshots__/handler-gocardless.test.ts.snap": [
-		1008,
+		1009,
 		7,
-		702
+		703
 	],
 	"./pay_to/actions": [
 		583,
@@ -5538,14 +5538,14 @@ var map = {
 		33
 	],
 	"./pay_to/actions/interface": [
-		871,
+		873,
 		9,
-		569
+		570
 	],
 	"./pay_to/actions/interface.ts": [
-		871,
+		873,
 		9,
-		569
+		570
 	],
 	"./pay_to/api": [
 		463,
@@ -5578,24 +5578,24 @@ var map = {
 		293
 	],
 	"./pay_to/handlers/adyen": [
-		872,
+		874,
 		9,
-		376
+		377
 	],
 	"./pay_to/handlers/adyen.ts": [
-		872,
+		874,
 		9,
-		376
+		377
 	],
 	"./pay_to/handlers/gocardless": [
-		873,
+		875,
 		9,
-		439
+		440
 	],
 	"./pay_to/handlers/gocardless.ts": [
-		873,
+		875,
 		9,
-		439
+		440
 	],
 	"./pay_to/handlers/index": [
 		364,
@@ -5608,16 +5608,16 @@ var map = {
 		293
 	],
 	"./pay_to/handlers/stripe": [
-		874,
+		876,
 		9,
 		5,
-		396
+		397
 	],
 	"./pay_to/handlers/stripe.ts": [
-		874,
+		876,
 		9,
 		5,
-		396
+		397
 	],
 	"./pay_to/loader": [
 		532,
@@ -5640,14 +5640,14 @@ var map = {
 		179
 	],
 	"./pay_to/loader/interface": [
-		875,
+		877,
 		9,
-		570
+		571
 	],
 	"./pay_to/loader/interface.ts": [
-		875,
+		877,
 		9,
-		570
+		571
 	],
 	"./payconiq_by_bancontact/api": [
 		694,
@@ -5680,16 +5680,16 @@ var map = {
 		8
 	],
 	"./payconiq_by_bancontact/handlers/adyen": [
-		876,
+		878,
 		9,
 		8,
-		571
+		572
 	],
 	"./payconiq_by_bancontact/handlers/adyen.ts": [
-		876,
+		878,
 		9,
 		8,
-		571
+		572
 	],
 	"./payconiq_by_bancontact/handlers/index": [
 		419,
@@ -5702,16 +5702,16 @@ var map = {
 		8
 	],
 	"./payconiq_by_bancontact/handlers/mollie": [
-		877,
+		879,
 		9,
 		8,
-		473
+		474
 	],
 	"./payconiq_by_bancontact/handlers/mollie.ts": [
-		877,
+		879,
 		9,
 		8,
-		473
+		474
 	],
 	"./payconiq_by_bancontact/loader": [
 		540,
@@ -5738,14 +5738,14 @@ var map = {
 		295
 	],
 	"./payconiq_by_bancontact/loader/interface": [
-		878,
+		880,
 		9,
-		572
+		573
 	],
 	"./payconiq_by_bancontact/loader/interface.ts": [
-		878,
+		880,
 		9,
-		572
+		573
 	],
 	"./payconiq_by_bancontact/types": [
 		695,
@@ -5778,18 +5778,18 @@ var map = {
 		297
 	],
 	"./payme/handlers/adyen": [
-		879,
+		881,
 		9,
 		1,
 		2,
-		397
+		398
 	],
 	"./payme/handlers/adyen.ts": [
-		879,
+		881,
 		9,
 		1,
 		2,
-		397
+		398
 	],
 	"./payme/handlers/index": [
 		397,
@@ -5822,14 +5822,14 @@ var map = {
 		180
 	],
 	"./payme/loader/interface": [
-		880,
+		882,
 		9,
-		573
+		574
 	],
 	"./payme/loader/interface.ts": [
-		880,
+		882,
 		9,
-		573
+		574
 	],
 	"./payme/types": [
 		696,
@@ -5876,16 +5876,16 @@ var map = {
 		93
 	],
 	"./paynow/handlers/stripe": [
-		881,
+		883,
 		9,
 		5,
-		377
+		378
 	],
 	"./paynow/handlers/stripe.ts": [
-		881,
+		883,
 		9,
 		5,
-		377
+		378
 	],
 	"./paynow/loader": [
 		551,
@@ -5912,14 +5912,14 @@ var map = {
 		86
 	],
 	"./paynow/loader/interface": [
-		882,
+		884,
 		9,
-		574
+		575
 	],
 	"./paynow/loader/interface.ts": [
-		882,
+		884,
 		9,
-		574
+		575
 	],
 	"./paynow/types": [
 		697,
@@ -5962,14 +5962,14 @@ var map = {
 		34
 	],
 	"./paypal_express_checkout/actions/interface": [
-		883,
+		885,
 		9,
-		575
+		576
 	],
 	"./paypal_express_checkout/actions/interface.ts": [
-		883,
+		885,
 		9,
-		575
+		576
 	],
 	"./paypal_express_checkout/api": [
 		459,
@@ -6002,48 +6002,48 @@ var map = {
 		134
 	],
 	"./paypal_express_checkout/handlers/adyen": [
-		884,
+		886,
 		9,
 		1,
 		2,
-		369
+		370
 	],
 	"./paypal_express_checkout/handlers/adyen.ts": [
-		884,
+		886,
 		9,
 		1,
 		2,
-		369
+		370
 	],
 	"./paypal_express_checkout/handlers/braintree": [
-		885,
+		887,
 		9,
-		410
+		411
 	],
 	"./paypal_express_checkout/handlers/braintree.ts": [
-		885,
+		887,
 		9,
-		410
+		411
 	],
 	"./paypal_express_checkout/handlers/checkout_com": [
-		886,
+		888,
 		9,
-		422
+		423
 	],
 	"./paypal_express_checkout/handlers/checkout_com.ts": [
-		886,
+		888,
 		9,
-		422
+		423
 	],
 	"./paypal_express_checkout/handlers/deutsche_bank": [
-		887,
+		889,
 		9,
-		423
+		424
 	],
 	"./paypal_express_checkout/handlers/deutsche_bank.ts": [
-		887,
+		889,
 		9,
-		423
+		424
 	],
 	"./paypal_express_checkout/handlers/index": [
 		334,
@@ -6056,40 +6056,40 @@ var map = {
 		134
 	],
 	"./paypal_express_checkout/handlers/paypal": [
-		888,
+		890,
 		9,
 		7,
 		67,
-		576
+		577
 	],
 	"./paypal_express_checkout/handlers/paypal.ts": [
-		888,
+		890,
 		9,
 		7,
 		67,
-		576
+		577
 	],
 	"./paypal_express_checkout/handlers/paypal_express_checkout": [
-		734,
+		735,
 		9,
 		7,
 		67
 	],
 	"./paypal_express_checkout/handlers/paypal_express_checkout.ts": [
-		734,
+		735,
 		9,
 		7,
 		67
 	],
 	"./paypal_express_checkout/handlers/stripe": [
-		889,
+		891,
 		9,
-		357
+		359
 	],
 	"./paypal_express_checkout/handlers/stripe.ts": [
-		889,
+		891,
 		9,
-		357
+		359
 	],
 	"./paypal_express_checkout/loader": [
 		514,
@@ -6112,14 +6112,14 @@ var map = {
 		109
 	],
 	"./paypal_express_checkout/loader/interface": [
-		890,
+		892,
 		9,
-		577
+		578
 	],
 	"./paypal_express_checkout/loader/interface.ts": [
-		890,
+		892,
 		9,
-		577
+		578
 	],
 	"./paypal_express_checkout/types": [
 		698,
@@ -6162,14 +6162,14 @@ var map = {
 		181
 	],
 	"./paypay/actions/interface": [
-		891,
+		893,
 		9,
-		578
+		579
 	],
 	"./paypay/actions/interface.ts": [
-		891,
+		893,
 		9,
-		578
+		579
 	],
 	"./paypay/api": [
 		492,
@@ -6202,18 +6202,18 @@ var map = {
 		303
 	],
 	"./paypay/handlers/adyen": [
-		892,
+		894,
 		9,
 		1,
 		2,
-		398
+		399
 	],
 	"./paypay/handlers/adyen.ts": [
-		892,
+		894,
 		9,
 		1,
 		2,
-		398
+		399
 	],
 	"./paypay/handlers/index": [
 		371,
@@ -6226,14 +6226,14 @@ var map = {
 		303
 	],
 	"./paypay/handlers/stripe": [
-		893,
+		895,
 		9,
-		474
+		475
 	],
 	"./paypay/handlers/stripe.ts": [
-		893,
+		895,
 		9,
-		474
+		475
 	],
 	"./paypay/loader": [
 		558,
@@ -6256,14 +6256,14 @@ var map = {
 		182
 	],
 	"./paypay/loader/interface": [
-		894,
+		896,
 		9,
-		579
+		580
 	],
 	"./paypay/loader/interface.ts": [
-		894,
+		896,
 		9,
-		579
+		580
 	],
 	"./paypay/types": [
 		700,
@@ -6306,14 +6306,14 @@ var map = {
 		183
 	],
 	"./picpay/actions/interface": [
-		895,
+		897,
 		9,
-		580
+		581
 	],
 	"./picpay/actions/interface.ts": [
-		895,
+		897,
 		9,
-		580
+		581
 	],
 	"./picpay/api": [
 		493,
@@ -6346,14 +6346,14 @@ var map = {
 		306
 	],
 	"./picpay/handlers/dlocal": [
-		896,
+		898,
 		9,
-		475
+		476
 	],
 	"./picpay/handlers/dlocal.ts": [
-		896,
+		898,
 		9,
-		475
+		476
 	],
 	"./picpay/handlers/index": [
 		385,
@@ -6386,14 +6386,14 @@ var map = {
 		184
 	],
 	"./picpay/loader/interface": [
-		897,
+		899,
 		9,
-		581
+		582
 	],
 	"./picpay/loader/interface.ts": [
-		897,
+		899,
 		9,
-		581
+		582
 	],
 	"./picpay/types": [
 		702,
@@ -6436,14 +6436,14 @@ var map = {
 		40
 	],
 	"./pix/actions/interface": [
-		898,
+		900,
 		9,
-		582
+		583
 	],
 	"./pix/actions/interface.ts": [
-		898,
+		900,
 		9,
-		582
+		583
 	],
 	"./pix/handlers": [
 		352,
@@ -6456,40 +6456,40 @@ var map = {
 		94
 	],
 	"./pix/handlers/adyen": [
-		899,
+		901,
 		9,
 		1,
 		2,
-		399
+		400
 	],
 	"./pix/handlers/adyen.ts": [
-		899,
+		901,
 		9,
 		1,
 		2,
-		399
+		400
 	],
 	"./pix/handlers/dlocal": [
-		900,
+		902,
 		9,
-		378
+		379
 	],
 	"./pix/handlers/dlocal.ts": [
-		900,
+		902,
 		9,
-		378
+		379
 	],
 	"./pix/handlers/ebanx": [
-		901,
+		903,
 		9,
 		1,
-		424
+		425
 	],
 	"./pix/handlers/ebanx.ts": [
-		901,
+		903,
 		9,
 		1,
-		424
+		425
 	],
 	"./pix/handlers/index": [
 		352,
@@ -6502,16 +6502,16 @@ var map = {
 		94
 	],
 	"./pix/handlers/stripe": [
-		902,
+		904,
 		9,
 		5,
-		400
+		401
 	],
 	"./pix/handlers/stripe.ts": [
-		902,
+		904,
 		9,
 		5,
-		400
+		401
 	],
 	"./pix/loader": [
 		525,
@@ -6534,14 +6534,14 @@ var map = {
 		87
 	],
 	"./pix/loader/interface": [
-		903,
+		905,
 		9,
-		583
+		584
 	],
 	"./pix/loader/interface.ts": [
-		903,
+		905,
 		9,
-		583
+		584
 	],
 	"./promptpay/handlers": [
 		400,
@@ -6568,16 +6568,16 @@ var map = {
 		95
 	],
 	"./promptpay/handlers/stripe": [
-		904,
+		906,
 		9,
 		5,
-		379
+		380
 	],
 	"./promptpay/handlers/stripe.ts": [
-		904,
+		906,
 		9,
 		5,
-		379
+		380
 	],
 	"./promptpay/loader": [
 		552,
@@ -6604,14 +6604,14 @@ var map = {
 		88
 	],
 	"./promptpay/loader/interface": [
-		905,
+		907,
 		9,
-		584
+		585
 	],
 	"./promptpay/loader/interface.ts": [
-		905,
+		907,
 		9,
-		584
+		585
 	],
 	"./promptpay/types": [
 		703,
@@ -6654,14 +6654,14 @@ var map = {
 		185
 	],
 	"./qpay/actions/interface": [
-		906,
+		908,
 		9,
-		585
+		586
 	],
 	"./qpay/actions/interface.ts": [
-		906,
+		908,
 		9,
-		585
+		586
 	],
 	"./qpay/api": [
 		494,
@@ -6694,14 +6694,14 @@ var map = {
 		310
 	],
 	"./qpay/handlers/checkout_com": [
-		907,
+		909,
 		9,
-		476
+		477
 	],
 	"./qpay/handlers/checkout_com.ts": [
-		907,
+		909,
 		9,
-		476
+		477
 	],
 	"./qpay/handlers/index": [
 		404,
@@ -6734,14 +6734,14 @@ var map = {
 		186
 	],
 	"./qpay/loader/interface": [
-		908,
+		910,
 		9,
-		586
+		587
 	],
 	"./qpay/loader/interface.ts": [
-		908,
+		910,
 		9,
-		586
+		587
 	],
 	"./qpay/types": [
 		705,
@@ -6784,14 +6784,14 @@ var map = {
 		187
 	],
 	"./rakuten_pay/actions/interface": [
-		909,
+		911,
 		9,
-		587
+		588
 	],
 	"./rakuten_pay/actions/interface.ts": [
-		909,
+		911,
 		9,
-		587
+		588
 	],
 	"./rakuten_pay/api": [
 		495,
@@ -6824,18 +6824,18 @@ var map = {
 		313
 	],
 	"./rakuten_pay/handlers/adyen": [
-		910,
+		912,
 		9,
 		1,
 		2,
-		401
+		402
 	],
 	"./rakuten_pay/handlers/adyen.ts": [
-		910,
+		912,
 		9,
 		1,
 		2,
-		401
+		402
 	],
 	"./rakuten_pay/handlers/index": [
 		381,
@@ -6868,14 +6868,14 @@ var map = {
 		188
 	],
 	"./rakuten_pay/loader/interface": [
-		911,
+		913,
 		9,
-		588
+		589
 	],
 	"./rakuten_pay/loader/interface.ts": [
-		911,
+		913,
 		9,
-		588
+		589
 	],
 	"./rakuten_pay/types": [
 		707,
@@ -6918,14 +6918,14 @@ var map = {
 		189
 	],
 	"./revolut_pay/actions/interface": [
-		912,
+		914,
 		9,
-		589
+		590
 	],
 	"./revolut_pay/actions/interface.ts": [
-		912,
+		914,
 		9,
-		589
+		590
 	],
 	"./revolut_pay/api": [
 		496,
@@ -6968,14 +6968,14 @@ var map = {
 		316
 	],
 	"./revolut_pay/handlers/stripe": [
-		913,
+		915,
 		9,
-		477
+		478
 	],
 	"./revolut_pay/handlers/stripe.ts": [
-		913,
+		915,
 		9,
-		477
+		478
 	],
 	"./revolut_pay/loader": [
 		553,
@@ -6998,14 +6998,14 @@ var map = {
 		190
 	],
 	"./revolut_pay/loader/interface": [
-		914,
+		916,
 		9,
-		590
+		591
 	],
 	"./revolut_pay/loader/interface.ts": [
-		914,
+		916,
 		9,
-		590
+		591
 	],
 	"./revolut_pay/types": [
 		709,
@@ -7028,9 +7028,9 @@ var map = {
 		317
 	],
 	"./sepa_instant_transfer/__tests__/__snapshots__/handler-gocardless.test.ts.snap": [
-		1012,
+		1013,
 		7,
-		703
+		704
 	],
 	"./sepa_instant_transfer/actions": [
 		584,
@@ -7053,14 +7053,14 @@ var map = {
 		35
 	],
 	"./sepa_instant_transfer/actions/interface": [
-		915,
+		917,
 		9,
-		591
+		592
 	],
 	"./sepa_instant_transfer/actions/interface.ts": [
-		915,
+		917,
 		9,
-		591
+		592
 	],
 	"./sepa_instant_transfer/api": [
 		464,
@@ -7093,14 +7093,14 @@ var map = {
 		69
 	],
 	"./sepa_instant_transfer/handlers/gocardless": [
-		916,
+		918,
 		9,
-		361
+		363
 	],
 	"./sepa_instant_transfer/handlers/gocardless.ts": [
-		916,
+		918,
 		9,
-		361
+		363
 	],
 	"./sepa_instant_transfer/handlers/index": [
 		387,
@@ -7133,14 +7133,14 @@ var map = {
 		57
 	],
 	"./sepa_instant_transfer/loader/interface": [
-		917,
+		919,
 		9,
-		592
+		593
 	],
 	"./sepa_instant_transfer/loader/interface.ts": [
-		917,
+		919,
 		9,
-		592
+		593
 	],
 	"./sofort/actions": [
 		573,
@@ -7163,14 +7163,14 @@ var map = {
 		36
 	],
 	"./sofort/actions/interface": [
-		918,
+		920,
 		9,
-		593
+		594
 	],
 	"./sofort/actions/interface.ts": [
-		918,
+		920,
 		9,
-		593
+		594
 	],
 	"./sofort/api": [
 		453,
@@ -7203,24 +7203,24 @@ var map = {
 		320
 	],
 	"./sofort/handlers/adyen": [
-		919,
+		921,
 		9,
-		478
+		479
 	],
 	"./sofort/handlers/adyen.ts": [
-		919,
+		921,
 		9,
-		478
+		479
 	],
 	"./sofort/handlers/checkout_com": [
-		920,
+		922,
 		9,
-		479
+		480
 	],
 	"./sofort/handlers/checkout_com.ts": [
-		920,
+		922,
 		9,
-		479
+		480
 	],
 	"./sofort/handlers/index": [
 		343,
@@ -7233,24 +7233,24 @@ var map = {
 		320
 	],
 	"./sofort/handlers/mollie": [
-		921,
+		923,
 		9,
-		380
+		381
 	],
 	"./sofort/handlers/mollie.ts": [
-		921,
+		923,
 		9,
-		380
+		381
 	],
 	"./sofort/handlers/stripe": [
-		922,
+		924,
 		9,
-		480
+		481
 	],
 	"./sofort/handlers/stripe.ts": [
-		922,
+		924,
 		9,
-		480
+		481
 	],
 	"./sofort/loader": [
 		506,
@@ -7273,14 +7273,14 @@ var map = {
 		191
 	],
 	"./sofort/loader/interface": [
-		923,
+		925,
 		9,
-		594
+		595
 	],
 	"./sofort/loader/interface.ts": [
-		923,
+		925,
 		9,
-		594
+		595
 	],
 	"./sofort/types": [
 		710,
@@ -7323,14 +7323,14 @@ var map = {
 		192
 	],
 	"./south_korean_cards/actions/interface": [
-		924,
+		926,
 		9,
-		595
+		596
 	],
 	"./south_korean_cards/actions/interface.ts": [
-		924,
+		926,
 		9,
-		595
+		596
 	],
 	"./south_korean_cards/api": [
 		497,
@@ -7373,14 +7373,14 @@ var map = {
 		323
 	],
 	"./south_korean_cards/handlers/stripe": [
-		925,
+		927,
 		9,
-		481
+		482
 	],
 	"./south_korean_cards/handlers/stripe.ts": [
-		925,
+		927,
 		9,
-		481
+		482
 	],
 	"./south_korean_cards/loader": [
 		559,
@@ -7403,14 +7403,14 @@ var map = {
 		193
 	],
 	"./south_korean_cards/loader/interface": [
-		926,
+		928,
 		9,
-		596
+		597
 	],
 	"./south_korean_cards/loader/interface.ts": [
-		926,
+		928,
 		9,
-		596
+		597
 	],
 	"./south_korean_cards/types": [
 		712,
@@ -7453,14 +7453,14 @@ var map = {
 		37
 	],
 	"./stablecoin/actions/interface": [
-		927,
+		929,
 		9,
-		597
+		598
 	],
 	"./stablecoin/actions/interface.ts": [
-		927,
+		929,
 		9,
-		597
+		598
 	],
 	"./stablecoin/api": [
 		454,
@@ -7503,14 +7503,14 @@ var map = {
 		326
 	],
 	"./stablecoin/handlers/stripe": [
-		928,
+		930,
 		9,
-		482
+		483
 	],
 	"./stablecoin/handlers/stripe.ts": [
-		928,
+		930,
 		9,
-		482
+		483
 	],
 	"./stablecoin/loader": [
 		507,
@@ -7533,14 +7533,14 @@ var map = {
 		194
 	],
 	"./stablecoin/loader/interface": [
-		929,
+		931,
 		9,
-		598
+		599
 	],
 	"./stablecoin/loader/interface.ts": [
-		929,
+		931,
 		9,
-		598
+		599
 	],
 	"./stablecoin/types": [
 		713,
@@ -7573,28 +7573,28 @@ var map = {
 		328
 	],
 	"./swish/handlers/adyen": [
-		930,
+		932,
 		9,
 		1,
 		2,
-		402
+		403
 	],
 	"./swish/handlers/adyen.ts": [
-		930,
+		932,
 		9,
 		1,
 		2,
-		402
+		403
 	],
 	"./swish/handlers/checkout_com": [
-		931,
+		933,
 		9,
-		483
+		484
 	],
 	"./swish/handlers/checkout_com.ts": [
-		931,
+		933,
 		9,
-		483
+		484
 	],
 	"./swish/handlers/index": [
 		368,
@@ -7607,16 +7607,16 @@ var map = {
 		328
 	],
 	"./swish/handlers/stripe": [
-		932,
+		934,
 		9,
 		5,
-		403
+		404
 	],
 	"./swish/handlers/stripe.ts": [
-		932,
+		934,
 		9,
 		5,
-		403
+		404
 	],
 	"./swish/loader": [
 		549,
@@ -7639,14 +7639,14 @@ var map = {
 		195
 	],
 	"./swish/loader/interface": [
-		933,
+		935,
 		9,
-		599
+		600
 	],
 	"./swish/loader/interface.ts": [
-		933,
+		935,
 		9,
-		599
+		600
 	],
 	"./swish/types": [
 		714,
@@ -7689,14 +7689,14 @@ var map = {
 		196
 	],
 	"./tamara/actions/interface": [
-		934,
+		936,
 		9,
-		600
+		601
 	],
 	"./tamara/actions/interface.ts": [
-		934,
+		936,
 		9,
-		600
+		601
 	],
 	"./tamara/api": [
 		498,
@@ -7729,14 +7729,14 @@ var map = {
 		331
 	],
 	"./tamara/handlers/checkout_com": [
-		935,
+		937,
 		9,
-		484
+		485
 	],
 	"./tamara/handlers/checkout_com.ts": [
-		935,
+		937,
 		9,
-		484
+		485
 	],
 	"./tamara/handlers/index": [
 		403,
@@ -7769,14 +7769,14 @@ var map = {
 		197
 	],
 	"./tamara/loader/interface": [
-		936,
+		938,
 		9,
-		601
+		602
 	],
 	"./tamara/loader/interface.ts": [
-		936,
+		938,
 		9,
-		601
+		602
 	],
 	"./tamara/types": [
 		716,
@@ -7819,14 +7819,14 @@ var map = {
 		198
 	],
 	"./thai_qr/actions/interface": [
-		937,
+		939,
 		9,
-		602
+		603
 	],
 	"./thai_qr/actions/interface.ts": [
-		937,
+		939,
 		9,
-		602
+		603
 	],
 	"./thai_qr/api": [
 		499,
@@ -7861,16 +7861,16 @@ var map = {
 		111
 	],
 	"./thai_qr/handlers/dlocal": [
-		938,
+		940,
 		9,
 		1,
-		412
+		413
 	],
 	"./thai_qr/handlers/dlocal.ts": [
-		938,
+		940,
 		9,
 		1,
-		412
+		413
 	],
 	"./thai_qr/handlers/index": [
 		417,
@@ -7909,14 +7909,14 @@ var map = {
 		17
 	],
 	"./thai_qr/loader/interface": [
-		939,
+		941,
 		9,
-		603
+		604
 	],
 	"./thai_qr/loader/interface.ts": [
-		939,
+		941,
 		9,
-		603
+		604
 	],
 	"./thai_qr/types": [
 		718,
@@ -7959,14 +7959,14 @@ var map = {
 		199
 	],
 	"./touch_n_go/actions/interface": [
-		940,
+		942,
 		9,
-		604
+		605
 	],
 	"./touch_n_go/actions/interface.ts": [
-		940,
+		942,
 		9,
-		604
+		605
 	],
 	"./touch_n_go/api": [
 		500,
@@ -7999,24 +7999,24 @@ var map = {
 		336
 	],
 	"./touch_n_go/handlers/checkout_com": [
-		941,
+		943,
 		9,
-		485
+		486
 	],
 	"./touch_n_go/handlers/checkout_com.ts": [
-		941,
+		943,
 		9,
-		485
+		486
 	],
 	"./touch_n_go/handlers/dlocal": [
-		942,
+		944,
 		9,
-		486
+		487
 	],
 	"./touch_n_go/handlers/dlocal.ts": [
-		942,
+		944,
 		9,
-		486
+		487
 	],
 	"./touch_n_go/handlers/index": [
 		370,
@@ -8049,14 +8049,14 @@ var map = {
 		200
 	],
 	"./touch_n_go/loader/interface": [
-		943,
+		945,
 		9,
-		605
+		606
 	],
 	"./touch_n_go/loader/interface.ts": [
-		943,
+		945,
 		9,
-		605
+		606
 	],
 	"./touch_n_go/types": [
 		720,
@@ -8099,14 +8099,14 @@ var map = {
 		38
 	],
 	"./trustly/actions/interface": [
-		944,
+		946,
 		9,
-		606
+		607
 	],
 	"./trustly/actions/interface.ts": [
-		944,
+		946,
 		9,
-		606
+		607
 	],
 	"./trustly/api": [
 		468,
@@ -8139,18 +8139,18 @@ var map = {
 		339
 	],
 	"./trustly/handlers/adyen": [
-		945,
+		947,
 		9,
 		1,
 		2,
-		404
+		405
 	],
 	"./trustly/handlers/adyen.ts": [
-		945,
+		947,
 		9,
 		1,
 		2,
-		404
+		405
 	],
 	"./trustly/handlers/index": [
 		359,
@@ -8163,14 +8163,14 @@ var map = {
 		339
 	],
 	"./trustly/handlers/mollie": [
-		946,
+		948,
 		9,
-		487
+		488
 	],
 	"./trustly/handlers/mollie.ts": [
-		946,
+		948,
 		9,
-		487
+		488
 	],
 	"./trustly/loader": [
 		509,
@@ -8193,14 +8193,14 @@ var map = {
 		201
 	],
 	"./trustly/loader/interface": [
-		947,
+		949,
 		9,
-		607
+		608
 	],
 	"./trustly/loader/interface.ts": [
-		947,
+		949,
 		9,
-		607
+		608
 	],
 	"./trustly/types": [
 		721,
@@ -8243,14 +8243,14 @@ var map = {
 		202
 	],
 	"./twint/actions/interface": [
-		948,
+		950,
 		9,
-		608
+		609
 	],
 	"./twint/actions/interface.ts": [
-		948,
+		950,
 		9,
-		608
+		609
 	],
 	"./twint/api": [
 		501,
@@ -8283,28 +8283,28 @@ var map = {
 		342
 	],
 	"./twint/handlers/adyen": [
-		949,
+		951,
 		9,
 		1,
 		2,
-		405
+		406
 	],
 	"./twint/handlers/adyen.ts": [
-		949,
+		951,
 		9,
 		1,
 		2,
-		405
+		406
 	],
 	"./twint/handlers/checkout_com": [
-		950,
+		952,
 		9,
-		488
+		489
 	],
 	"./twint/handlers/checkout_com.ts": [
-		950,
+		952,
 		9,
-		488
+		489
 	],
 	"./twint/handlers/index": [
 		366,
@@ -8337,14 +8337,14 @@ var map = {
 		203
 	],
 	"./twint/loader/interface": [
-		951,
+		953,
 		9,
-		609
+		610
 	],
 	"./twint/loader/interface.ts": [
-		951,
+		953,
 		9,
-		609
+		610
 	],
 	"./upi/actions": [
 		723,
@@ -8367,14 +8367,14 @@ var map = {
 		204
 	],
 	"./upi/actions/interface": [
-		952,
+		954,
 		9,
-		610
+		611
 	],
 	"./upi/actions/interface.ts": [
-		952,
+		954,
 		9,
-		610
+		611
 	],
 	"./upi/api": [
 		502,
@@ -8407,18 +8407,18 @@ var map = {
 		107
 	],
 	"./upi/handlers/adyen": [
-		953,
+		955,
 		9,
 		1,
 		2,
-		370
+		371
 	],
 	"./upi/handlers/adyen.ts": [
-		953,
+		955,
 		9,
 		1,
 		2,
-		370
+		371
 	],
 	"./upi/handlers/index": [
 		363,
@@ -8431,34 +8431,34 @@ var map = {
 		107
 	],
 	"./upi/handlers/razorpay": [
-		735,
+		736,
 		9,
 		1,
 		51,
-		490
+		491
 	],
 	"./upi/handlers/razorpay.ts": [
-		735,
+		736,
 		9,
 		1,
 		51,
-		490
+		491
 	],
 	"./upi/handlers/stripe": [
-		954,
+		956,
 		9,
 		1,
 		5,
 		51,
-		611
+		612
 	],
 	"./upi/handlers/stripe.ts": [
-		954,
+		956,
 		9,
 		1,
 		5,
 		51,
-		611
+		612
 	],
 	"./upi/loader": [
 		524,
@@ -8481,14 +8481,14 @@ var map = {
 		97
 	],
 	"./upi/loader/interface": [
-		955,
+		957,
 		9,
-		612
+		613
 	],
 	"./upi/loader/interface.ts": [
-		955,
+		957,
 		9,
-		612
+		613
 	],
 	"./upi/types": [
 		724,
@@ -8531,14 +8531,14 @@ var map = {
 		39
 	],
 	"./venmo/actions/interface": [
-		956,
+		958,
 		9,
-		613
+		614
 	],
 	"./venmo/actions/interface.ts": [
-		956,
+		958,
 		9,
-		613
+		614
 	],
 	"./venmo/api": [
 		461,
@@ -8571,24 +8571,24 @@ var map = {
 		346
 	],
 	"./venmo/handlers/braintree": [
-		957,
+		959,
 		9,
-		440
+		441
 	],
 	"./venmo/handlers/braintree.ts": [
-		957,
+		959,
 		9,
-		440
+		441
 	],
 	"./venmo/handlers/checkout_com": [
-		958,
+		960,
 		9,
-		489
+		490
 	],
 	"./venmo/handlers/checkout_com.ts": [
-		958,
+		960,
 		9,
-		489
+		490
 	],
 	"./venmo/handlers/index": [
 		349,
@@ -8601,26 +8601,26 @@ var map = {
 		346
 	],
 	"./venmo/handlers/paypal": [
-		959,
+		961,
 		9,
 		7,
-		441
+		442
 	],
 	"./venmo/handlers/paypal.ts": [
-		959,
+		961,
 		9,
 		7,
-		441
+		442
 	],
 	"./venmo/handlers/utils": [
 		725,
 		9,
-		614
+		615
 	],
 	"./venmo/handlers/utils.ts": [
 		725,
 		9,
-		614
+		615
 	],
 	"./venmo/loader": [
 		515,
@@ -8643,14 +8643,14 @@ var map = {
 		205
 	],
 	"./venmo/loader/interface": [
-		960,
+		962,
 		9,
-		615
+		616
 	],
 	"./venmo/loader/interface.ts": [
-		960,
+		962,
 		9,
-		615
+		616
 	],
 	"./venmo/types": [
 		726,
@@ -8693,14 +8693,14 @@ var map = {
 		206
 	],
 	"./wechat_pay/actions/interface": [
-		961,
+		963,
 		9,
-		616
+		617
 	],
 	"./wechat_pay/actions/interface.ts": [
-		961,
+		963,
 		9,
-		616
+		617
 	],
 	"./wechat_pay/api": [
 		503,
@@ -8733,18 +8733,18 @@ var map = {
 		54
 	],
 	"./wechat_pay/handlers/adyen": [
-		962,
+		964,
 		9,
 		1,
 		2,
-		406
+		407
 	],
 	"./wechat_pay/handlers/adyen.ts": [
-		962,
+		964,
 		9,
 		1,
 		2,
-		406
+		407
 	],
 	"./wechat_pay/handlers/index": [
 		396,
@@ -8757,14 +8757,14 @@ var map = {
 		54
 	],
 	"./wechat_pay/handlers/stripe": [
-		963,
+		965,
 		9,
-		353
+		355
 	],
 	"./wechat_pay/handlers/stripe.ts": [
-		963,
+		965,
 		9,
-		353
+		355
 	],
 	"./wechat_pay/loader": [
 		570,
@@ -8787,14 +8787,14 @@ var map = {
 		18
 	],
 	"./wechat_pay/loader/interface": [
-		964,
+		966,
 		9,
-		617
+		618
 	],
 	"./wechat_pay/loader/interface.ts": [
-		964,
+		966,
 		9,
-		617
+		618
 	],
 	"./wechat_pay/types": [
 		728,
@@ -8834,5 +8834,5 @@ function webpackAsyncContext(req) {
 webpackAsyncContext.keys = function webpackAsyncContextKeys() {
 	return Object.keys(map);
 };
-webpackAsyncContext.id = 742;
+webpackAsyncContext.id = 744;
 module.exports = webpackAsyncContext;
